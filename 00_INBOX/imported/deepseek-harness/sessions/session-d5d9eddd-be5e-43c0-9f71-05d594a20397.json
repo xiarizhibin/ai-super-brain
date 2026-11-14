@@ -1,0 +1,372 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1790630936254,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 73,
+        "val": "安装 dsh-web-ui-all 插件"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 73,
+        "val": {
+          "first": {
+            "seq": 11,
+            "text": "@linxin666/dsh-web-ui-all把这个插件安装好"
+          },
+          "count": 1,
+          "lastSeq": 11
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 73,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 73,
+        "val": "workspace-write"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 73,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "timeContext": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "lastMessageTime": 1790642206083,
+          "lastInjectionTime": 1790642163288,
+          "lastTurnInjectionTime": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 26821,
+            "outputTokens": 1915,
+            "cacheReadTokens": 104320,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 6,
+            "buckets": {
+              "uncachedInputTokens": 439,
+              "outputTokens": 451,
+              "cacheReadTokens": 27520,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 73,
+        "val": {
+          "surfaceTokens": 17972,
+          "contextWindow": 1000000,
+          "pressureTokens": 27959,
+          "sampledSurfaceTokens": 17434
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 73,
+        "val": {
+          "nodes": [
+            {
+              "seq": 10,
+              "heuristicTokens": 1995,
+              "system": true
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 12,
+              "heuristicTokens": 137,
+              "system": false
+            },
+            {
+              "seq": 13,
+              "heuristicTokens": 709,
+              "system": false
+            },
+            {
+              "seq": 14,
+              "heuristicTokens": 73,
+              "system": false
+            },
+            {
+              "seq": 22,
+              "heuristicTokens": 68,
+              "system": false
+            },
+            {
+              "seq": 24,
+              "heuristicTokens": 2033,
+              "system": false
+            },
+            {
+              "seq": 26,
+              "heuristicTokens": 1971,
+              "system": false
+            },
+            {
+              "seq": 30,
+              "heuristicTokens": 200,
+              "system": false
+            },
+            {
+              "seq": 34,
+              "heuristicTokens": 7324,
+              "system": false
+            },
+            {
+              "seq": 36,
+              "heuristicTokens": 131,
+              "system": false
+            },
+            {
+              "seq": 40,
+              "heuristicTokens": 119,
+              "system": false
+            },
+            {
+              "seq": 44,
+              "heuristicTokens": 359,
+              "system": false
+            },
+            {
+              "seq": 46,
+              "heuristicTokens": 170,
+              "system": false
+            },
+            {
+              "seq": 50,
+              "heuristicTokens": 214,
+              "system": false
+            },
+            {
+              "seq": 52,
+              "heuristicTokens": 210,
+              "system": false
+            },
+            {
+              "seq": 54,
+              "heuristicTokens": 747,
+              "system": false
+            },
+            {
+              "seq": 58,
+              "heuristicTokens": 612,
+              "system": false
+            },
+            {
+              "seq": 60,
+              "heuristicTokens": 170,
+              "system": false
+            },
+            {
+              "seq": 62,
+              "heuristicTokens": 175,
+              "system": false
+            },
+            {
+              "seq": 66,
+              "heuristicTokens": 451,
+              "system": false
+            },
+            {
+              "seq": 70,
+              "heuristicTokens": 87,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 1995,
+            "toolsTokens": 8909,
+            "messageTokens": 15977
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 73,
+        "val": "cordis"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 73,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 73,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 73,
+        "val": {}
+      },
+      "fujiang-armor": {
+        "ver": 3,
+        "seq": 73,
+        "val": {
+          "running": false,
+          "verdict": "pass",
+          "words": [],
+          "safe": [],
+          "risk": [],
+          "domain": null,
+          "domainHits": 0
+        }
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 64,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 71
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 73,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 7,
+              "prompt": "@linxin666/dsh-web-ui-all把这个插件安装好",
+              "response": "Now I'll install the bundle via the plugin manager. This needs approval since it changes the profile."
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "preset": "workspace-write",
+          "sandbox": "workspace-write",
+          "approval": "ask",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 73,
+        "val": {
+          "turns": 1,
+          "steps": 6,
+          "llmMs": 13421,
+          "toolMs": 29135,
+          "ttftMs": 6599,
+          "ttftSteps": 6,
+          "decodeMs": 6822,
+          "decodeTokens": 1915,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 73,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 73,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 73,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 73,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 73,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1790642163285
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 73,
+        "val": null
+      }
+    }
+  }
+}

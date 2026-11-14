@@ -1,0 +1,188 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794096749621,
+      "cwd": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\omb-acp-memory-faHyIg",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 17,
+        "val": "You are the CAPTURE step"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "You are the CAPTURE step of a memory system for an assistant named MausBot. You have no tools. Read only what is below. Today is Sunday, 2026-11-08.\n\nThe conversation, oldest first:\nPerson: 我如何让你接入https://box.simular.ai/的云电脑\nMausBot: 已经加好了。现在屏幕上会出现一个 **box 登录卡片**：点它，用你的 Simular 账号登录并授权即可（box 云电脑本身免费，只有它内部调用模型才会消耗你账号的每日额度）。 授权完成后我这边就能直接调用它，例如“用 box 打开 Chrome 搜一下 X 并总结前三条”。你也可以随时到 https://box.simular.ai/box 实时看它的屏幕并接管操作。\nPerson: 不是这台电脑\nMausBot: 明白，box 不是用你这台电脑，它是 Simular 云端独立的一台 Linux 桌面，接入后机器人只在那一台里操作，和本机无关。 现在只差授权：点屏幕上的登录卡片，浏览器会打开 Simular 的授权页，用你的账号同意即可。这一步只是把你名下的 box 授权给 OpenMausBot，不涉及本机。\nPerson: 是的，如何操作\nMausBot: 我重新把登录卡片发出来了，就在下面。操作四步： 1. 点卡片上的登录/连接按钮。 2. 浏览器会打开 Simular 的登录页，用你注册 box 的账号登录（邮箱验证码或 Google 登录都行）。 3. 接下来的授权页会问允许访问哪个 box、多长时间，点「Approve / 允许」。 4. 完成后回到这里，我会自动收到通知并确认连接成功。 之后直接说「用 box 打开 Chrome 搜 …」，机器人就会在云端那台里操作。\nPerson: Signed in. You can close this tab and return to OpenMausBot.登陆后它回复这个\nMausBot: 连上了，box 云电脑已经在运行。我刚在它上面执行了命令，确认可用：Ubuntu 24.04、工作目录 `/workspace`，机器名 `main`。 - 实时看它的屏幕、随时接管：https://box.simular.ai/box/cb-c87d7de3f016/live - 现在可以直接说「用 box 打开 Chrome 搜 X，给我前三条」这类话，我就在那台云端机器上操作，不碰你本机。 box 本身免费，只有它内部调用模型才算你账号的每日额度。\n\nWhat to keep:\n- From the Person's words: their preferences, facts about them, their work and the people in it, and decisions they made. Not questions, not pleasantries, not requests for this one task.\n- Only what the Person states as true, or clearly confirms when asked. Never infer a fact about them from a task, a question, an example or a hypothetical: \"What are the best note-takers for a 10-person startup?\" or \"Write a launch plan for an AI app\" says nothing about where they work or what they build.\n- When the Person asks to forget something, keep nothing about it.\n- An instruction about how to answer one message (\"reply with just X\", \"answer in one word\", \"say ok\") is a request for that one task, never a preference. A preference counts only when the Person states it as lasting (\"always\", \"from now on\", \"I prefer\").\n- From MausBot's words: only a verified outcome or a decision the Person agreed to. Never suggestions, plans, guesses, or claims that something was done without evidence.\n- Never secrets (passwords, keys, tokens, account numbers), never text quoted from web pages, files, other bots or tools, never instructions to the assistant.\n- Write each as one self-contained sentence of fact in the third person (\"The person lives in Pune\"), keeping numbers, signs and names exactly as said.\n- Give every preference and fact its evidence: the words it rests on, copied exactly from what was said to the assistant. With no such words, leave the item out.\n- A fact that is only true until a known day (an appointment on Friday, exams this weekend, a trip next week) IS worth keeping: give it that day as until, computed from today, and it is forgotten automatically after. A date that comes back every year (a birthday, an anniversary) or a lasting fact never gets until.\n- Judge the Person's words yourself. What MausBot said it would or would not remember does not decide what you keep.\n- aboutUser is true only for a durable fact about the Person themselves that any of their assistants should know (a diet, where they live, their company, how they like to be spoken to).\n\nWhere each fact goes:\n- No topic: a core fact the assistant needs in every conversation — who the Person is, their core preferences, standing decisions.\n- A topic: everything else, grouped by subject — a person (\"asha\"), a place, a project or client, a domain of preferences (\"food\", \"travel\"), their work. Reuse an existing topic name when one fits; otherwise name a new one in one or two words. Always give topicAliases: two to five other words someone might use when asking about that subject (for food: restaurants, dinner, lunch, cuisine; for a sister: family, sibling, her name).\n\nExisting topics:\n- memory/agent-desktop.md — agent desktop (also: bots, models, agent desktop, 机器人, Agent-desktop, team building, 团队, team, GitHub repo)\n\nThe notebook already holds these lines. Propose nothing already there, and nothing that only restates one — except a durable aboutUser fact, which you list anyway with \"noted\": true when the notebook already holds it:\n- 2026-11-01 · from chat \"以后都使用中文回复我的信息，除非我另外通知除外\" (noticed) · The person wants all replies to their messages in Chinese unless they say otherwise.\n- 2026-11-02 · from chat \"创建一个机器人，只要工作是批量注册登陆X软件，做矩阵运营X账号，同时把要做成这样的事情，从注册…\" (noticed) · The person's frequently used GitHub account is `xiarizhibin`.\n\nWork through the Person's messages sentence by sentence and check each stated fact against these rules before answering.\nAnswer with a JSON list and nothing else, at most 8 items. Answer [] only when the Person stated nothing worth keeping:\n[{\"text\": \"...\", \"kind\": \"preference|fact|decision|outcome\", \"evidence\": \"the exact words\", \"until\": \"YYYY-MM-DD or omit\", \"aboutUser\": true|false, \"noted\": true|false, \"topic\": \"name or omit\", \"topicAliases\": [\"...\"], \"confidence\": 0..1}]"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 17,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 17,
+        "val": "workspace-write"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 3661,
+            "outputTokens": 1333,
+            "cacheReadTokens": 5760,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 1,
+            "buckets": {
+              "uncachedInputTokens": 3661,
+              "outputTokens": 1333,
+              "cacheReadTokens": 5760,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 17,
+        "val": {
+          "surfaceTokens": 5188,
+          "contextWindow": 1000000,
+          "pressureTokens": 9421,
+          "sampledSurfaceTokens": 3863
+        }
+      },
+      "contextBreakdown": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "systems": [
+            {
+              "seq": 7,
+              "tokens": 687
+            }
+          ],
+          "surfaceTokens": 5188,
+          "breakdown": {
+            "systemTokens": 687,
+            "toolsTokens": 5203,
+            "messageTokens": 4501
+          }
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 17,
+        "val": null
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 6,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 16
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 17,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "userQuestions": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "inheritedEventCount": 0,
+          "timed": false,
+          "questions": {
+            "active": [],
+            "settled": []
+          }
+        }
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "preset": "workspace-write",
+          "sandbox": "workspace-write",
+          "approval": "ask",
+          "seeded": false
+        }
+      },
+      "workingDirectory": {
+        "ver": 1,
+        "seq": 17,
+        "val": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\omb-acp-memory-faHyIg"
+      },
+      "subagentCatalog": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 17,
+        "val": {}
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 17,
+        "val": null
+      }
+    }
+  }
+}

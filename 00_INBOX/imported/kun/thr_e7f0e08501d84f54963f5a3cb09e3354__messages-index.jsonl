@@ -1,0 +1,12 @@
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"user_message","isPublic":true,"baseline":false,"offset":0,"recordBytes":1018}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"error","isPublic":true,"baseline":false,"offset":1019,"recordBytes":541}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"user_message","isPublic":true,"baseline":false,"offset":1561,"recordBytes":1132}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"model_context","isPublic":false,"baseline":false,"offset":2694,"recordBytes":18208}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"error","isPublic":true,"baseline":false,"offset":20903,"recordBytes":897}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"user_message","isPublic":true,"baseline":false,"offset":21801,"recordBytes":1132}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"error","isPublic":true,"baseline":false,"offset":22934,"recordBytes":784}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"user_message","isPublic":true,"baseline":false,"offset":23719,"recordBytes":1132}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"error","isPublic":true,"baseline":false,"offset":24852,"recordBytes":820}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"user_message","isPublic":true,"baseline":false,"offset":25673,"recordBytes":1132}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"assistant_reasoning","isPublic":true,"baseline":false,"offset":26806,"recordBytes":9360}
+{"itemId":"[REDACTED_LONG_TOKEN]","turnId":"[REDACTED_LONG_TOKEN]","kind":"assistant_text","isPublic":true,"baseline":false,"offset":36167,"recordBytes":5071}

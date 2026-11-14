@@ -1,0 +1,279 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794567944482,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 24,
+        "val": "确认 Agent HUD 可协助任务"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 24,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "[Agent HUD · 来自 Codex · 与 DeepSeek 沟通 · m-95afd06c3dce]\n\n你好，我现在通过 Agent HUD 与你沟通。请回复一句确认，并告诉我你当前可以协助处理哪些任务。\n\n请用 agent-hud 的 MCP 工具 mcp__agent-hud__send_message 回复，reply_to: m-95afd06c3dce，回复会作为一条消息送到发件方。没有这个工具时就直接作答，发件方能取回你这一轮最后的回答。"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 24,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 24,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 24,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 24,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 27821,
+            "outputTokens": 220,
+            "cacheReadTokens": 26112,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 2,
+            "buckets": {
+              "uncachedInputTokens": 975,
+              "outputTokens": 27,
+              "cacheReadTokens": 26112,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 24,
+        "val": {
+          "surfaceTokens": 10091,
+          "contextWindow": 272000,
+          "pressureTokens": 27087,
+          "sampledSurfaceTokens": 10073
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 24,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7358,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 66,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1857,
+              "system": false
+            },
+            {
+              "seq": 17,
+              "heuristicTokens": 72,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 32,
+              "system": false
+            },
+            {
+              "seq": 22,
+              "heuristicTokens": 18,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7358,
+            "toolsTokens": 16930,
+            "messageTokens": 2733
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 24,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 24,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 24,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 24,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 24,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 21,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 23
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 24,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 24,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "[Agent HUD · 来自 Codex · 与 DeepSeek 沟通 · m-95afd06…",
+              "response": "已通过 Agent HUD 回复确认。消息已排队，待对方打开该会话后送达。"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 24,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": false
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 24,
+        "val": {
+          "turns": 1,
+          "steps": 2,
+          "llmMs": 13468,
+          "toolMs": 2570,
+          "ttftMs": 9411,
+          "ttftSteps": 2,
+          "decodeMs": 4057,
+          "decodeTokens": 220,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 24,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 24,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 24,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 24,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 24,
+        "val": {
+          "lastUsed": {
+            "provider": "magpie-responses",
+            "model": "codex/gpt-5.6-terra"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 24,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1794568006731
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 24,
+        "val": null
+      }
+    }
+  }
+}

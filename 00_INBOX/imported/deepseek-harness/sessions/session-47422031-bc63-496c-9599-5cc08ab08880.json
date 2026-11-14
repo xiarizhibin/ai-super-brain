@@ -1,0 +1,374 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1793379904011,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 73,
+        "val": "电动两轮摩托车骑行技能分析"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 73,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "电动两轮摩托车是如何骑行的，帮我用技能分析告诉我"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 73,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 73,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 73,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "timeContext": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "lastMessageTime": 1793390449512,
+          "lastInjectionTime": 1793390334454,
+          "lastTurnInjectionTime": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 13483,
+            "outputTokens": 5120,
+            "cacheReadTokens": 222464,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 8,
+            "buckets": {
+              "uncachedInputTokens": 3549,
+              "outputTokens": 2960,
+              "cacheReadTokens": 33408,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 73,
+        "val": {
+          "surfaceTokens": 19060,
+          "contextWindow": 1000000,
+          "pressureTokens": 36957,
+          "sampledSurfaceTokens": 17823
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 73,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 14,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 1606,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 73,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 125,
+              "system": false
+            },
+            {
+              "seq": 21,
+              "heuristicTokens": 1020,
+              "system": false
+            },
+            {
+              "seq": 23,
+              "heuristicTokens": 107,
+              "system": false
+            },
+            {
+              "seq": 27,
+              "heuristicTokens": 76,
+              "system": false
+            },
+            {
+              "seq": 29,
+              "heuristicTokens": 483,
+              "system": false
+            },
+            {
+              "seq": 33,
+              "heuristicTokens": 68,
+              "system": false
+            },
+            {
+              "seq": 35,
+              "heuristicTokens": 194,
+              "system": false
+            },
+            {
+              "seq": 39,
+              "heuristicTokens": 281,
+              "system": false
+            },
+            {
+              "seq": 41,
+              "heuristicTokens": 1403,
+              "system": false
+            },
+            {
+              "seq": 43,
+              "heuristicTokens": 154,
+              "system": false
+            },
+            {
+              "seq": 47,
+              "heuristicTokens": 264,
+              "system": false
+            },
+            {
+              "seq": 49,
+              "heuristicTokens": 85,
+              "system": false
+            },
+            {
+              "seq": 51,
+              "heuristicTokens": 1355,
+              "system": false
+            },
+            {
+              "seq": 55,
+              "heuristicTokens": 175,
+              "system": false
+            },
+            {
+              "seq": 57,
+              "heuristicTokens": 142,
+              "system": false
+            },
+            {
+              "seq": 59,
+              "heuristicTokens": 402,
+              "system": false
+            },
+            {
+              "seq": 63,
+              "heuristicTokens": 183,
+              "system": false
+            },
+            {
+              "seq": 65,
+              "heuristicTokens": 1305,
+              "system": false
+            },
+            {
+              "seq": 67,
+              "heuristicTokens": 885,
+              "system": false
+            },
+            {
+              "seq": 71,
+              "heuristicTokens": 1237,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 13620,
+            "messageTokens": 11743
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 73,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 73,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 73,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 73,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 69,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 72
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 73,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "电动两轮摩托车是如何骑行的，帮我用技能分析告诉我",
+              "response": "## 用了什么技能 `agent-reach`（互联网能力路由）——先运行 `agent-reach doctor --json` 进行环境检查，确认 **Exa 搜索、B站、Jina Reader** 三个渠道可用（小红书、Reddit…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": false
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 73,
+        "val": {
+          "turns": 1,
+          "steps": 8,
+          "llmMs": 41740,
+          "toolMs": 72859,
+          "ttftMs": 9616,
+          "ttftSteps": 8,
+          "decodeMs": 32124,
+          "decodeTokens": 5120,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 73,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 73,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 73,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 73,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 73,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 73,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1793390334452
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 73,
+        "val": null
+      }
+    }
+  }
+}

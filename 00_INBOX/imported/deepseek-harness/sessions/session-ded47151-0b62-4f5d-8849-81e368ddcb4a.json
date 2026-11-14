@@ -1,0 +1,445 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1793667000719,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 126,
+        "val": "免费接收美日新手机号平台"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 126,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "你可以找到免费接收美国电话号码或者日本新加坡手机号码的平台吗"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 126,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 126,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 126,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 126,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 12110,
+            "outputTokens": 8692,
+            "cacheReadTokens": 565120,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 18,
+            "buckets": {
+              "uncachedInputTokens": 650,
+              "outputTokens": 1303,
+              "cacheReadTokens": 36992,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 126,
+        "val": {
+          "surfaceTokens": 20559,
+          "contextWindow": 1000000,
+          "pressureTokens": 37642,
+          "sampledSurfaceTokens": 19843
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 126,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 16,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1735,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 383,
+              "system": false
+            },
+            {
+              "seq": 21,
+              "heuristicTokens": 189,
+              "system": false
+            },
+            {
+              "seq": 23,
+              "heuristicTokens": 3094,
+              "system": false
+            },
+            {
+              "seq": 27,
+              "heuristicTokens": 287,
+              "system": false
+            },
+            {
+              "seq": 29,
+              "heuristicTokens": 176,
+              "system": false
+            },
+            {
+              "seq": 33,
+              "heuristicTokens": 277,
+              "system": false
+            },
+            {
+              "seq": 35,
+              "heuristicTokens": 143,
+              "system": false
+            },
+            {
+              "seq": 39,
+              "heuristicTokens": 320,
+              "system": false
+            },
+            {
+              "seq": 41,
+              "heuristicTokens": 131,
+              "system": false
+            },
+            {
+              "seq": 45,
+              "heuristicTokens": 269,
+              "system": false
+            },
+            {
+              "seq": 47,
+              "heuristicTokens": 77,
+              "system": false
+            },
+            {
+              "seq": 51,
+              "heuristicTokens": 430,
+              "system": false
+            },
+            {
+              "seq": 53,
+              "heuristicTokens": 92,
+              "system": false
+            },
+            {
+              "seq": 57,
+              "heuristicTokens": 215,
+              "system": false
+            },
+            {
+              "seq": 59,
+              "heuristicTokens": 19,
+              "system": false
+            },
+            {
+              "seq": 63,
+              "heuristicTokens": 159,
+              "system": false
+            },
+            {
+              "seq": 65,
+              "heuristicTokens": 168,
+              "system": false
+            },
+            {
+              "seq": 69,
+              "heuristicTokens": 113,
+              "system": false
+            },
+            {
+              "seq": 71,
+              "heuristicTokens": 124,
+              "system": false
+            },
+            {
+              "seq": 75,
+              "heuristicTokens": 265,
+              "system": false
+            },
+            {
+              "seq": 77,
+              "heuristicTokens": 105,
+              "system": false
+            },
+            {
+              "seq": 81,
+              "heuristicTokens": 200,
+              "system": false
+            },
+            {
+              "seq": 83,
+              "heuristicTokens": 12,
+              "system": false
+            },
+            {
+              "seq": 87,
+              "heuristicTokens": 487,
+              "system": false
+            },
+            {
+              "seq": 89,
+              "heuristicTokens": 209,
+              "system": false
+            },
+            {
+              "seq": 93,
+              "heuristicTokens": 241,
+              "system": false
+            },
+            {
+              "seq": 95,
+              "heuristicTokens": 16,
+              "system": false
+            },
+            {
+              "seq": 99,
+              "heuristicTokens": 107,
+              "system": false
+            },
+            {
+              "seq": 101,
+              "heuristicTokens": 244,
+              "system": false
+            },
+            {
+              "seq": 105,
+              "heuristicTokens": 182,
+              "system": false
+            },
+            {
+              "seq": 107,
+              "heuristicTokens": 201,
+              "system": false
+            },
+            {
+              "seq": 111,
+              "heuristicTokens": 248,
+              "system": false
+            },
+            {
+              "seq": 113,
+              "heuristicTokens": 79,
+              "system": false
+            },
+            {
+              "seq": 117,
+              "heuristicTokens": 286,
+              "system": false
+            },
+            {
+              "seq": 119,
+              "heuristicTokens": 539,
+              "system": false
+            },
+            {
+              "seq": 123,
+              "heuristicTokens": 716,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 13242
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 126,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 126,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 126,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 126,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 126,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 121,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 124
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 126,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 126,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "你可以找到免费接收美国电话号码或者日本新加坡手机号码的平台吗",
+              "response": "可以。我已经测试过一批平台是否能正常打开（测试线路是老挝，测试方式是用 curl 下载页面并检测 HTTP 状态码和页面内容）。结论按号码国家分开说明： ## 一、美国号码（免费公开收码，实测有真实号码） | 平台 | 实测情况 | |-…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 126,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 126,
+        "val": {
+          "turns": 1,
+          "steps": 18,
+          "llmMs": 93248,
+          "toolMs": 195663,
+          "ttftMs": 50913,
+          "ttftSteps": 18,
+          "decodeMs": 42335,
+          "decodeTokens": 8692,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 126,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 126,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 126,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 126,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 126,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 126,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1793667045384
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 126,
+        "val": null
+      }
+    }
+  }
+}

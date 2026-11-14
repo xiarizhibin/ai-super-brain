@@ -1,0 +1,188 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794148186915,
+      "cwd": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\omb-acp-memory-B5txw9",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 17,
+        "val": "You are the ORGANIZE step"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "You are the ORGANIZE step of a memory system. You have no tools. Read only what is below.\n\nAn assistant's core notebook, loaded into every conversation, holds these numbered lines:\n[0] The person has decided that all Kaggle-related matters, including competitions, datasets, Notebooks and submissions, are to be handled by kaggle云电脑.\n\nTopic files it already keeps:\n- memory/agent-desktop.md — agent desktop (also: bots, models, agent desktop, 机器人, Agent-desktop, team building, 团队, team, GitHub repo)\n- memory/box.md — box (also: simular, 云电脑, cloud computer, box 云电脑, 云端桌面)\n- memory/proxy-node.md — proxy node (also: 节点, 机场, 代理, 服务器, VPS)\n\nCore, never moved: facts about the person themselves that matter in any conversation — their name, where they live now, their company and role, their diet, allergies and health needs, how they like to be spoken to, and standing decisions.\nMove a line only when it is detail about a particular subject: another person (\"asha\"), a project or client, a trip or a place, likes and dislikes in one domain (\"food\"). Reuse an existing topic name when one fits; otherwise name a new one in one or two words.\nWhen in doubt, keep the line in the notebook.\nFor each line to move, give its number, the topic, and aliases: two to five other words someone might use when asking about that subject.\nAnswer with one JSON object and nothing else:\n{\"moves\": [{\"i\": <number>, \"topic\": \"name\", \"aliases\": [\"...\"]}]}\nWhen every line is core, answer {\"moves\": []}."
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 17,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 17,
+        "val": "workspace-write"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 2568,
+            "outputTokens": 83,
+            "cacheReadTokens": 5760,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 1,
+            "buckets": {
+              "uncachedInputTokens": 2568,
+              "outputTokens": 83,
+              "cacheReadTokens": 5760,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 17,
+        "val": {
+          "surfaceTokens": 3081,
+          "contextWindow": 1000000,
+          "pressureTokens": 8328,
+          "sampledSurfaceTokens": 2987
+        }
+      },
+      "contextBreakdown": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "systems": [
+            {
+              "seq": 7,
+              "tokens": 687
+            }
+          ],
+          "surfaceTokens": 3081,
+          "breakdown": {
+            "systemTokens": 687,
+            "toolsTokens": 5203,
+            "messageTokens": 2394
+          }
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 17,
+        "val": null
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 6,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 16
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 17,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "userQuestions": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "inheritedEventCount": 0,
+          "timed": false,
+          "questions": {
+            "active": [],
+            "settled": []
+          }
+        }
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "preset": "workspace-write",
+          "sandbox": "workspace-write",
+          "approval": "ask",
+          "seeded": false
+        }
+      },
+      "workingDirectory": {
+        "ver": 1,
+        "seq": 17,
+        "val": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\omb-acp-memory-B5txw9"
+      },
+      "subagentCatalog": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 17,
+        "val": {}
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 17,
+        "val": null
+      }
+    }
+  }
+}

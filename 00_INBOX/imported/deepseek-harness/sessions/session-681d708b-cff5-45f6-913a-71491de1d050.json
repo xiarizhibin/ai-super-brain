@@ -1,0 +1,290 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1793572404756,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 35,
+        "val": "Stripe网站功能及使用技巧"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 35,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "https://stripe.com/这个网站是具备什么功能的网站，stripe有哪些使用技巧和需要注意的设置问题"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 35,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 35,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 35,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 35,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 16478,
+            "outputTokens": 3364,
+            "cacheReadTokens": 63488,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 3,
+            "buckets": {
+              "uncachedInputTokens": 8578,
+              "outputTokens": 2903,
+              "cacheReadTokens": 24576,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 35,
+        "val": {
+          "surfaceTokens": 21473,
+          "contextWindow": 1000000,
+          "pressureTokens": 33154,
+          "sampledSurfaceTokens": 19873
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 35,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 23,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 1735,
+              "system": false
+            },
+            {
+              "seq": 18,
+              "heuristicTokens": 132,
+              "system": false
+            },
+            {
+              "seq": 20,
+              "heuristicTokens": 1020,
+              "system": false
+            },
+            {
+              "seq": 24,
+              "heuristicTokens": 155,
+              "system": false
+            },
+            {
+              "seq": 27,
+              "heuristicTokens": 5481,
+              "system": false
+            },
+            {
+              "seq": 28,
+              "heuristicTokens": 3904,
+              "system": false
+            },
+            {
+              "seq": 32,
+              "heuristicTokens": 1600,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 14156
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 35,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 35,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 35,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 35,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 35,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 30,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 33
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 35,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 35,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "https://stripe.com/这个网站是具备什么功能的网站，stripe有哪些使用技巧和需…",
+              "response": "**Stripe（stripe.com）** 是「金融基础设施 / 支付服务商（PSP）」平台，不是普通电商站。它面向开发者，提供整套在线收款、订阅计费、企业资金管理和嵌入式金融的 API 与托管页面。它不直接面向消费者；消费者只会接触到…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 35,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 35,
+        "val": {
+          "turns": 1,
+          "steps": 3,
+          "llmMs": 27129,
+          "toolMs": 6608,
+          "ttftMs": 5530,
+          "ttftSteps": 3,
+          "decodeMs": 21599,
+          "decodeTokens": 3364,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 35,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 35,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 35,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 35,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 35,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 35,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1793572471692
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 35,
+        "val": null
+      }
+    }
+  }
+}

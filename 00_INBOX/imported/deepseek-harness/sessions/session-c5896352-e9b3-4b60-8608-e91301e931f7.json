@@ -1,0 +1,279 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794279429384,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 23,
+        "val": "你从零开始把准备原材料开始"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 23,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "你从零开始把准备原材料开始到制作完成ETN的所有过程和注意事项全部详细的讲解一下"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 23,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 23,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 23,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 23,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 7098,
+            "outputTokens": 1643,
+            "cacheReadTokens": 44833,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 2,
+            "buckets": {
+              "uncachedInputTokens": 3998,
+              "outputTokens": 1561,
+              "cacheReadTokens": 24007,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 23,
+        "val": {
+          "surfaceTokens": 13066,
+          "contextWindow": 262144,
+          "pressureTokens": 28005,
+          "sampledSurfaceTokens": 12223
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 23,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 18,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1769,
+              "system": false
+            },
+            {
+              "seq": 16,
+              "heuristicTokens": 45,
+              "system": false
+            },
+            {
+              "seq": 18,
+              "heuristicTokens": 2386,
+              "system": false
+            },
+            {
+              "seq": 21,
+              "heuristicTokens": 843,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 5749
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 23,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 23,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 23,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 23,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 23,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 20,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 22
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 23,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 23,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "你从零开始把准备原材料开始到制作完成ETN的所有过程和注意事项全部详细的讲解一下",
+              "response": "## ETN（以太坊名称服务 ENS）制作全过程详解 ETN 通常指的是 **Ethereum Name Service (ENS)** —— 以太坊上的去中心化域名系统。下面是从零开始制作 ENS 域名的完整流程和注意事项。 --- #…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 23,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": false
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 23,
+        "val": {
+          "turns": 1,
+          "steps": 2,
+          "llmMs": 59325,
+          "toolMs": 27,
+          "ttftMs": 11241,
+          "ttftSteps": 2,
+          "decodeMs": 48084,
+          "decodeTokens": 1643,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 23,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 23,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 23,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 23,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 23,
+        "val": {
+          "lastUsed": {
+            "provider": "magpie",
+            "model": "kaggle-deepseek//kaggle/input/datasets/zhibinxiong/deepseek-v4-q4-k-m/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.Q4_K_M.gguf"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 23,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1794279451606
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 23,
+        "val": null
+      }
+    }
+  }
+}

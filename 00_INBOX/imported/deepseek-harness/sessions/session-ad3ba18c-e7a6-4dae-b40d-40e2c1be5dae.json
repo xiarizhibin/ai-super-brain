@@ -1,0 +1,285 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1793828532229,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 29,
+        "val": "微信支付宝账号强制下线技术原理"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 29,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "网络上出现了点号的技术，就是通过某种技巧，让一个正常登陆的微信号，支付宝号，强制下线，无法再正常使用这个号码，这是如何实现的技巧"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 29,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 29,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 29,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 29,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 11383,
+            "outputTokens": 6337,
+            "cacheReadTokens": 45568,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 2,
+            "buckets": {
+              "uncachedInputTokens": 8312,
+              "outputTokens": 4454,
+              "cacheReadTokens": 25216,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 29,
+        "val": {
+          "surfaceTokens": 16564,
+          "contextWindow": 1000000,
+          "pressureTokens": 33528,
+          "sampledSurfaceTokens": 14563
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 29,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 24,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1606,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 1117,
+              "system": false
+            },
+            {
+              "seq": 22,
+              "heuristicTokens": 1708,
+              "system": false
+            },
+            {
+              "seq": 23,
+              "heuristicTokens": 2103,
+              "system": false
+            },
+            {
+              "seq": 27,
+              "heuristicTokens": 2001,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 9247
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 29,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 29,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 29,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 29,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 29,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 25,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 28
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 29,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 29,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "网络上出现了点号的技术，就是通过某种技巧，让一个正常登陆的微信号，支付宝号，强制下线，无法再正常使…",
+              "response": "## 先说结论（把“点号”这个说法拆开） “点号”是黑产圈对一套流程的绰号，并非一项技术。它的准确含义是**“顶号、占号”**：用合法或半合法手段取得一份能通过服务端认证的**新登录凭证**，再用这份凭证把目标账号的另一端登录会话顶掉，紧…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 29,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": false
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 29,
+        "val": {
+          "turns": 1,
+          "steps": 2,
+          "llmMs": 46313,
+          "toolMs": 17701,
+          "ttftMs": 3162,
+          "ttftSteps": 2,
+          "decodeMs": 43151,
+          "decodeTokens": 6337,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 29,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 29,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 29,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 29,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 29,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 29,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1793833876131
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 29,
+        "val": null
+      }
+    }
+  }
+}

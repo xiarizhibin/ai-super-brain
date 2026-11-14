@@ -1,0 +1,389 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1792816117178,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 91,
+        "val": "Claude Code 接入 DeepSeek V4 Flash"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 91,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "Claude Code如何接入deepseek-v4-flash"
+          },
+          "count": 2,
+          "lastSeq": 42
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 91,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 91,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 91,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "timeContext": {
+        "ver": 2,
+        "seq": 91,
+        "val": {
+          "lastMessageTime": 1792816302200,
+          "lastInjectionTime": 1792816161169,
+          "lastTurnInjectionTime": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 91,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 20192,
+            "outputTokens": 8167,
+            "cacheReadTokens": 290304,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 11,
+            "buckets": {
+              "uncachedInputTokens": 249,
+              "outputTokens": 103,
+              "cacheReadTokens": 33920,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 91,
+        "val": {
+          "surfaceTokens": 17341,
+          "contextWindow": 1000000,
+          "pressureTokens": 34169,
+          "sampledSurfaceTokens": 17281
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 91,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 16,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 1486,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 73,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 566,
+              "system": false
+            },
+            {
+              "seq": 21,
+              "heuristicTokens": 69,
+              "system": false
+            },
+            {
+              "seq": 23,
+              "heuristicTokens": 142,
+              "system": false
+            },
+            {
+              "seq": 28,
+              "heuristicTokens": 382,
+              "system": false
+            },
+            {
+              "seq": 30,
+              "heuristicTokens": 299,
+              "system": false
+            },
+            {
+              "seq": 36,
+              "heuristicTokens": 189,
+              "system": false
+            },
+            {
+              "seq": 38,
+              "heuristicTokens": 262,
+              "system": false
+            },
+            {
+              "seq": 42,
+              "heuristicTokens": 11,
+              "system": false
+            },
+            {
+              "seq": 44,
+              "heuristicTokens": 802,
+              "system": false
+            },
+            {
+              "seq": 46,
+              "heuristicTokens": 124,
+              "system": false
+            },
+            {
+              "seq": 50,
+              "heuristicTokens": 181,
+              "system": false
+            },
+            {
+              "seq": 52,
+              "heuristicTokens": 41,
+              "system": false
+            },
+            {
+              "seq": 56,
+              "heuristicTokens": 1410,
+              "system": false
+            },
+            {
+              "seq": 58,
+              "heuristicTokens": 45,
+              "system": false
+            },
+            {
+              "seq": 62,
+              "heuristicTokens": 149,
+              "system": false
+            },
+            {
+              "seq": 64,
+              "heuristicTokens": 332,
+              "system": false
+            },
+            {
+              "seq": 68,
+              "heuristicTokens": 1166,
+              "system": false
+            },
+            {
+              "seq": 70,
+              "heuristicTokens": 45,
+              "system": false
+            },
+            {
+              "seq": 74,
+              "heuristicTokens": 363,
+              "system": false
+            },
+            {
+              "seq": 76,
+              "heuristicTokens": 411,
+              "system": false
+            },
+            {
+              "seq": 80,
+              "heuristicTokens": 1262,
+              "system": false
+            },
+            {
+              "seq": 83,
+              "heuristicTokens": 32,
+              "system": false
+            },
+            {
+              "seq": 87,
+              "heuristicTokens": 60,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 13620,
+            "messageTokens": 10024
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 91,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 91,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 91,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 91,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 91,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 85,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 88
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 91,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 91,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "Claude Code如何接入deepseek-v4-flash",
+              "response": "脚本已附在下方。执行顺序建议：先 `curl` 查 `/v1/models` 确认 `deepseek-v4-flash` 这个 id 真实存在 → 跑 `cc-provider.ps1 -Mode deepseek -ApiKey sk…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 91,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 91,
+        "val": {
+          "turns": 1,
+          "steps": 11,
+          "llmMs": 109901,
+          "toolMs": 30321,
+          "ttftMs": 75048,
+          "ttftSteps": 11,
+          "decodeMs": 34853,
+          "decodeTokens": 8167,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 91,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 91,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 91,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 91,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 91,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 91,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1792816201448
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 91,
+        "val": null
+      }
+    }
+  }
+}

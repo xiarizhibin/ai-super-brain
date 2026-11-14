@@ -1,0 +1,188 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1793567882962,
+      "cwd": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\omb-acp-memory-n2ztiy",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 17,
+        "val": "You are the CAPTURE step"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "You are the CAPTURE step of a memory system for an assistant named MausBot. You have no tools. Read only what is below. Today is Monday, 2026-11-02.\n\nThe conversation, oldest first:\nPerson: 可以安装官方原版APK软件的商店有哪些\nMausBot: 想安装**官方原版**（由开发者自己签名、未经改动的 APK），按可靠性排序如下： | 商店 | 可靠性 | 说明 | |---|---|---| | **Google Play** | 最高 | 官方渠道，直接装官方签名包；国行机通常没有，需要 GMS | | **手机自带应用商店**（华为、小米、OPPO、vivo、荣耀、三星 Galaxy Store） | 高 | 厂商商店的上架包一般是原版，但部分应用会被替换成渠道包 | | **开发者官网** | 最高 | 很多软件官网直接提供 APK 下载，例如 Telegram、Signal、Firefox；这是最干净的来源 | | **APKMirror** | 较高 | 第三方站点，但它会校验开发者签名，并保留原始签名；通常靠谱，适合 Google Play 装不了的机型 | | **APKPure** | 中等 | 多数是原版，但属第三方转载，偶尔有改包风险，安装前要核对签名 | | **F-Droid** | 高（仅开源） | 只收录开源应用，由 F-Droid 自行编译签名，不是原开发者签名 | | **Aurora Store** | 中等 | 匿名访问 Google Play 的第三方客户端，下载的仍是 Play 原包 | | **Aptoide、应用汇、各类“破解/修改版”站** | 低 | 改包、植入广告或木马的情况常见，不建议用于账号类应用 | 几点实用判断： - **核对签名**：正规原版的包名和签名证书应与开发者一致；同一应用在不同商店的签名不同，说明是渠道重签包。 - **优先选择官网或 Google Play**：涉及登录、支付、社交账号的应用（例如 X、WhatsApp、银行类应用），尽量只从这两个来源安装。 - **AAB 分包**：Google Play 现在分发的是拆分包，APKMirror 上会以 `.apkm` 形式提供，需要用配套安装器安装，不是普通 `.apk`。 如果你只是想装 X（推特）的官方客户端，最稳妥的是从 Google Play 安装，或者从 APKMirror 下载 X Corp 签名的包。需要的话，我可以帮你查当前最新版本的下载页。\n\nWhat to keep:\n- From the Person's words: their preferences, facts about them, their work and the people in it, and decisions they made. Not questions, not pleasantries, not requests for this one task.\n- Only what the Person states as true, or clearly confirms when asked. Never infer a fact about them from a task, a question, an example or a hypothetical: \"What are the best note-takers for a 10-person startup?\" or \"Write a launch plan for an AI app\" says nothing about where they work or what they build.\n- When the Person asks to forget something, keep nothing about it.\n- An instruction about how to answer one message (\"reply with just X\", \"answer in one word\", \"say ok\") is a request for that one task, never a preference. A preference counts only when the Person states it as lasting (\"always\", \"from now on\", \"I prefer\").\n- From MausBot's words: only a verified outcome or a decision the Person agreed to. Never suggestions, plans, guesses, or claims that something was done without evidence.\n- Never secrets (passwords, keys, tokens, account numbers), never text quoted from web pages, files, other bots or tools, never instructions to the assistant.\n- Write each as one self-contained sentence of fact in the third person (\"The person lives in Pune\"), keeping numbers, signs and names exactly as said.\n- Give every preference and fact its evidence: the words it rests on, copied exactly from what was said to the assistant. With no such words, leave the item out.\n- A fact that is only true until a known day (an appointment on Friday, exams this weekend, a trip next week) IS worth keeping: give it that day as until, computed from today, and it is forgotten automatically after. A date that comes back every year (a birthday, an anniversary) or a lasting fact never gets until.\n- Judge the Person's words yourself. What MausBot said it would or would not remember does not decide what you keep.\n- aboutUser is true only for a durable fact about the Person themselves that any of their assistants should know (a diet, where they live, their company, how they like to be spoken to).\n\nWhere each fact goes:\n- No topic: a core fact the assistant needs in every conversation — who the Person is, their core preferences, standing decisions.\n- A topic: everything else, grouped by subject — a person (\"asha\"), a place, a project or client, a domain of preferences (\"food\", \"travel\"), their work. Reuse an existing topic name when one fits; otherwise name a new one in one or two words. Always give topicAliases: two to five other words someone might use when asking about that subject (for food: restaurants, dinner, lunch, cuisine; for a sister: family, sibling, her name).\n\nExisting topics:\n- memory/agent-desktop.md — agent desktop (also: bots, models, agent desktop, 机器人, Agent-desktop)\n\nThe notebook already holds these lines. Propose nothing already there, and nothing that only restates one — except a durable aboutUser fact, which you list anyway with \"noted\": true when the notebook already holds it:\n- 2026-11-01 · from chat \"以后都使用中文回复我的信息，除非我另外通知除外\" (noticed) · The person wants all replies to their messages in Chinese unless they say otherwise.\n\nWork through the Person's messages sentence by sentence and check each stated fact against these rules before answering.\nAnswer with a JSON list and nothing else, at most 8 items. Answer [] only when the Person stated nothing worth keeping:\n[{\"text\": \"...\", \"kind\": \"preference|fact|decision|outcome\", \"evidence\": \"the exact words\", \"until\": \"YYYY-MM-DD or omit\", \"aboutUser\": true|false, \"noted\": true|false, \"topic\": \"name or omit\", \"topicAliases\": [\"...\"], \"confidence\": 0..1}]"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 17,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 17,
+        "val": "workspace-write"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 3472,
+            "outputTokens": 345,
+            "cacheReadTokens": 5760,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 1,
+            "buckets": {
+              "uncachedInputTokens": 3472,
+              "outputTokens": 345,
+              "cacheReadTokens": 5760,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 17,
+        "val": {
+          "surfaceTokens": 4179,
+          "contextWindow": 1000000,
+          "pressureTokens": 9232,
+          "sampledSurfaceTokens": 3783
+        }
+      },
+      "contextBreakdown": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "systems": [
+            {
+              "seq": 7,
+              "tokens": 687
+            }
+          ],
+          "surfaceTokens": 4179,
+          "breakdown": {
+            "systemTokens": 687,
+            "toolsTokens": 5203,
+            "messageTokens": 3492
+          }
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 17,
+        "val": null
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 6,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 16
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 17,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "userQuestions": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "inheritedEventCount": 0,
+          "timed": false,
+          "questions": {
+            "active": [],
+            "settled": []
+          }
+        }
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "preset": "workspace-write",
+          "sandbox": "workspace-write",
+          "approval": "ask",
+          "seeded": false
+        }
+      },
+      "workingDirectory": {
+        "ver": 1,
+        "seq": 17,
+        "val": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\omb-acp-memory-n2ztiy"
+      },
+      "subagentCatalog": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 17,
+        "val": {}
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 17,
+        "val": null
+      }
+    }
+  }
+}

@@ -1,0 +1,526 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1793570344611,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 165,
+        "val": "X账号运营安卓虚拟机选择"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 165,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "在虚拟机上建立矩阵X账号运营，使用什么安卓虚拟机更稳定方便，从哪里下载官方X软件可以使用邮箱注册登陆"
+          },
+          "count": 2,
+          "lastSeq": 34
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 165,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 165,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 165,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 165,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 47681,
+            "outputTokens": 12333,
+            "cacheReadTokens": 762368,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 2,
+            "step": 19,
+            "buckets": {
+              "uncachedInputTokens": 704,
+              "outputTokens": 980,
+              "cacheReadTokens": 49024,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 165,
+        "val": {
+          "surfaceTokens": 31896,
+          "contextWindow": 1000000,
+          "pressureTokens": 49728,
+          "sampledSurfaceTokens": 31225
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 165,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 21,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 1735,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 73,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 22,
+              "heuristicTokens": 142,
+              "system": false
+            },
+            {
+              "seq": 23,
+              "heuristicTokens": 142,
+              "system": false
+            },
+            {
+              "seq": 27,
+              "heuristicTokens": 1378,
+              "system": false
+            },
+            {
+              "seq": 34,
+              "heuristicTokens": 16,
+              "system": false
+            },
+            {
+              "seq": 36,
+              "heuristicTokens": 264,
+              "system": false
+            },
+            {
+              "seq": 38,
+              "heuristicTokens": 161,
+              "system": false
+            },
+            {
+              "seq": 40,
+              "heuristicTokens": 987,
+              "system": false
+            },
+            {
+              "seq": 44,
+              "heuristicTokens": 193,
+              "system": false
+            },
+            {
+              "seq": 46,
+              "heuristicTokens": 534,
+              "system": false
+            },
+            {
+              "seq": 48,
+              "heuristicTokens": 463,
+              "system": false
+            },
+            {
+              "seq": 52,
+              "heuristicTokens": 391,
+              "system": false
+            },
+            {
+              "seq": 54,
+              "heuristicTokens": 52,
+              "system": false
+            },
+            {
+              "seq": 56,
+              "heuristicTokens": 441,
+              "system": false
+            },
+            {
+              "seq": 60,
+              "heuristicTokens": 686,
+              "system": false
+            },
+            {
+              "seq": 62,
+              "heuristicTokens": 633,
+              "system": false
+            },
+            {
+              "seq": 64,
+              "heuristicTokens": 31,
+              "system": false
+            },
+            {
+              "seq": 68,
+              "heuristicTokens": 864,
+              "system": false
+            },
+            {
+              "seq": 70,
+              "heuristicTokens": 69,
+              "system": false
+            },
+            {
+              "seq": 72,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 76,
+              "heuristicTokens": 148,
+              "system": false
+            },
+            {
+              "seq": 78,
+              "heuristicTokens": 93,
+              "system": false
+            },
+            {
+              "seq": 82,
+              "heuristicTokens": 142,
+              "system": false
+            },
+            {
+              "seq": 84,
+              "heuristicTokens": 96,
+              "system": false
+            },
+            {
+              "seq": 88,
+              "heuristicTokens": 105,
+              "system": false
+            },
+            {
+              "seq": 90,
+              "heuristicTokens": 515,
+              "system": false
+            },
+            {
+              "seq": 94,
+              "heuristicTokens": 258,
+              "system": false
+            },
+            {
+              "seq": 96,
+              "heuristicTokens": 4909,
+              "system": false
+            },
+            {
+              "seq": 100,
+              "heuristicTokens": 459,
+              "system": false
+            },
+            {
+              "seq": 102,
+              "heuristicTokens": 62,
+              "system": false
+            },
+            {
+              "seq": 106,
+              "heuristicTokens": 191,
+              "system": false
+            },
+            {
+              "seq": 108,
+              "heuristicTokens": 218,
+              "system": false
+            },
+            {
+              "seq": 112,
+              "heuristicTokens": 202,
+              "system": false
+            },
+            {
+              "seq": 114,
+              "heuristicTokens": 389,
+              "system": false
+            },
+            {
+              "seq": 118,
+              "heuristicTokens": 233,
+              "system": false
+            },
+            {
+              "seq": 120,
+              "heuristicTokens": 715,
+              "system": false
+            },
+            {
+              "seq": 124,
+              "heuristicTokens": 546,
+              "system": false
+            },
+            {
+              "seq": 126,
+              "heuristicTokens": 58,
+              "system": false
+            },
+            {
+              "seq": 128,
+              "heuristicTokens": 257,
+              "system": false
+            },
+            {
+              "seq": 132,
+              "heuristicTokens": 230,
+              "system": false
+            },
+            {
+              "seq": 134,
+              "heuristicTokens": 1988,
+              "system": false
+            },
+            {
+              "seq": 138,
+              "heuristicTokens": 72,
+              "system": false
+            },
+            {
+              "seq": 140,
+              "heuristicTokens": 460,
+              "system": false
+            },
+            {
+              "seq": 142,
+              "heuristicTokens": 298,
+              "system": false
+            },
+            {
+              "seq": 144,
+              "heuristicTokens": 150,
+              "system": false
+            },
+            {
+              "seq": 148,
+              "heuristicTokens": 508,
+              "system": false
+            },
+            {
+              "seq": 150,
+              "heuristicTokens": 41,
+              "system": false
+            },
+            {
+              "seq": 154,
+              "heuristicTokens": 136,
+              "system": false
+            },
+            {
+              "seq": 156,
+              "heuristicTokens": 110,
+              "system": false
+            },
+            {
+              "seq": 158,
+              "heuristicTokens": 338,
+              "system": false
+            },
+            {
+              "seq": 162,
+              "heuristicTokens": 671,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12239,
+            "messageTokens": 24579
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 165,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 165,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 165,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 165,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 165,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 160,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 163
+          },
+          "lastTurn": 2
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 165,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 165,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "在虚拟机上建立矩阵X账号运营，使用什么安卓虚拟机更稳定方便，从哪里下载官方X软件可以使用邮箱注册登…",
+              "response": "搜索后端这台机器上装坏了（`@liustack/modsearch` 模块缺失），不耽误，方案直接给。 --- # 一、结论先行：选型分三档 | 场景 | 推荐方案 | 理由 | |---|---|---| | **≤ 20 个号**（最…"
+            },
+            {
+              "turn": 2,
+              "seq": 31,
+              "prompt": "@liustack/modsearch把这个缺失的模块重新安装好",
+              "response": "修好了。根因和修复过程如下。 ## 根因 profile 里装的依赖是 **git 源**： ```json \"@liustack/modsearch\": \"github:liustack/modsearch\" ``` 该包 `files…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 165,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 165,
+        "val": {
+          "turns": 2,
+          "steps": 21,
+          "llmMs": 109628,
+          "toolMs": 74703,
+          "ttftMs": 40162,
+          "ttftSteps": 21,
+          "decodeMs": 69466,
+          "decodeTokens": 12333,
+          "lastTurn": 2,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 165,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 165,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 165,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 165,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 165,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 165,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1793570519727
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 165,
+        "val": null
+      }
+    }
+  }
+}

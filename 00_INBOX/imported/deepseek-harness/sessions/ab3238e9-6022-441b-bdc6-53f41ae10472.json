@@ -1,0 +1,188 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794179201059,
+      "cwd": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\omb-acp-memory-c9CluT",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 17,
+        "val": "You are the CAPTURE step"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "You are the CAPTURE step of a memory system for an assistant named MausBot. You have no tools. Read only what is below. Today is Monday, 2026-11-09.\n\nThe conversation, oldest first:\nPerson: kaggle已经运行了，检查休眠之前安装在长期目录里的大模型是否还存在，如果存在让它接入本机电脑的magpie，让本机的agent都可以调用这个大模型\nMausBot: Magpie 已经找到了，在 `D:\\软件`，里面本来就有一条 **Kaggle** 的模型接入记录——但那条已经失效了。 | 项目 | 现状 | |---|---| | Magpie | 已安装，本机 12 个 agent 都归它管 | | Kaggle 这条接入 | 有，模型 `DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.Q4_K_M` | | 旧地址 | `https://cover-baby-macro-expires.trycloudflare.com/v1` | | 连通性 | **已断**：这个临时隧道域名现在根本解析不到，Kaggle 一重启它就作废了 | | 谁在用 | DeepSeek Harness 当前就指向这个模型，所以它现在其实调不通 | Kaggle 那台机器我这边没有直接通道，已经交给 **kaggle云电脑** 去核实了，让它做三件事： 1. 查 `/kaggle/working/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.Q4_K_M.gguf` 以及 `/kaggle/input` 等持久目录里，这个模型文件还在不在、多大； 2. 如果在，就用原来的方式把推理服务拉起来，再开一条新的 cloudflared 隧道； 3. 从公网实测 `/v1/models` 和一次对话请求，把新地址、模型 id、端口、鉴权方式报回来。 拿到新地址后我这边直接改 Magpie 里这条 Kaggle 接入，然后跑一次真实对话验证，验证通过后本机所有 agent 在选模型时就能看到并调用它。 有一点先提醒：Kaggle 的 `/kaggle/working` 是会话级目录，重启后**可能**被清空。如果它报“文件不存在”，那就得重新放模型，我会把结果原样告诉你，不会自己乱下几十 GB。\n\nWhat to keep:\n- From the Person's words: their preferences, facts about them, their work and the people in it, and decisions they made. Not questions, not pleasantries, not requests for this one task.\n- Only what the Person states as true, or clearly confirms when asked. Never infer a fact about them from a task, a question, an example or a hypothetical: \"What are the best note-takers for a 10-person startup?\" or \"Write a launch plan for an AI app\" says nothing about where they work or what they build.\n- When the Person asks to forget something, keep nothing about it.\n- An instruction about how to answer one message (\"reply with just X\", \"answer in one word\", \"say ok\") is a request for that one task, never a preference. A preference counts only when the Person states it as lasting (\"always\", \"from now on\", \"I prefer\").\n- From MausBot's words: only a verified outcome or a decision the Person agreed to. Never suggestions, plans, guesses, or claims that something was done without evidence.\n- Never secrets (passwords, keys, tokens, account numbers), never text quoted from web pages, files, other bots or tools, never instructions to the assistant.\n- Write each as one self-contained sentence of fact in the third person (\"The person lives in Pune\"), keeping numbers, signs and names exactly as said.\n- Give every preference and fact its evidence: the words it rests on, copied exactly from what was said to the assistant. With no such words, leave the item out.\n- A fact that is only true until a known day (an appointment on Friday, exams this weekend, a trip next week) IS worth keeping: give it that day as until, computed from today, and it is forgotten automatically after. A date that comes back every year (a birthday, an anniversary) or a lasting fact never gets until.\n- Judge the Person's words yourself. What MausBot said it would or would not remember does not decide what you keep.\n- aboutUser is true only for a durable fact about the Person themselves that any of their assistants should know (a diet, where they live, their company, how they like to be spoken to).\n\nWhere each fact goes:\n- No topic: a core fact the assistant needs in every conversation — who the Person is, their core preferences, standing decisions.\n- A topic: everything else, grouped by subject — a person (\"asha\"), a place, a project or client, a domain of preferences (\"food\", \"travel\"), their work. Reuse an existing topic name when one fits; otherwise name a new one in one or two words. Always give topicAliases: two to five other words someone might use when asking about that subject (for food: restaurants, dinner, lunch, cuisine; for a sister: family, sibling, her name).\n\nExisting topics:\n- memory/agent-desktop.md — agent desktop (also: bots, models, agent desktop, 机器人, Agent-desktop, team building, 团队, team, GitHub repo)\n- memory/box.md — box (also: simular, 云电脑, cloud computer, box 云电脑, 云端桌面, box2, Chrome 扩展, 沉浸式翻译, 浏览器扩展)\n- memory/proxy-node.md — proxy node (also: 节点, 机场, 代理, 服务器, VPS)\n\nThe notebook already holds these lines. Propose nothing already there, and nothing that only restates one — except a durable aboutUser fact, which you list anyway with \"noted\": true when the notebook already holds it:\n- 2026-11-01 · from chat \"以后都使用中文回复我的信息，除非我另外通知除外\" (noticed) · The person wants all replies to their messages in Chinese unless they say otherwise.\n- 2026-11-02 · from chat \"创建一个机器人，只要工作是批量注册登陆X软件，做矩阵运营X账号，同时把要做成这样的事情，从注册…\" (noticed) · The person's frequently used GitHub account is `xiarizhibin`.\n- 2026-11-08 · from chat \"以后都使用中文回复我的信息，除非我另外通知除外\" (noticed) · The person has decided that all Kaggle-related matters, including competitions, datasets, Notebooks and submissions, are to be handled by kaggle云电脑.\n- 2026-11-09 · from dream across 2 chats · The person writes short, fragmentary instructions (e.g. '已经登陆了，帮我启动', '让它拉起来', '把box设置成中文', or repeating 'muse ai' until understood) and expects the assistant to infer the intent and act without asking clarifying questions.\n- 2026-11-09 · from dream across 2 chats · The person hands off work in stages, adding the next request only after the previous step is done (waking the Kaggle session first, then restoring the model service; installing Muse first, then switching box to Chinese).\n\nWork through the Person's messages sentence by sentence and check each stated fact against these rules before answering.\nAnswer with a JSON list and nothing else, at most 8 items. Answer [] only when the Person stated nothing worth keeping:\n[{\"text\": \"...\", \"kind\": \"preference|fact|decision|outcome\", \"evidence\": \"the exact words\", \"until\": \"YYYY-MM-DD or omit\", \"aboutUser\": true|false, \"noted\": true|false, \"topic\": \"name or omit\", \"topicAliases\": [\"...\"], \"confidence\": 0..1}]"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 17,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 17,
+        "val": "workspace-write"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 3905,
+            "outputTokens": 2233,
+            "cacheReadTokens": 5760,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 1,
+            "buckets": {
+              "uncachedInputTokens": 3905,
+              "outputTokens": 2233,
+              "cacheReadTokens": 5760,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 17,
+        "val": {
+          "surfaceTokens": 6445,
+          "contextWindow": 1000000,
+          "pressureTokens": 9665,
+          "sampledSurfaceTokens": 4075
+        }
+      },
+      "contextBreakdown": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "systems": [
+            {
+              "seq": 7,
+              "tokens": 687
+            }
+          ],
+          "surfaceTokens": 6445,
+          "breakdown": {
+            "systemTokens": 687,
+            "toolsTokens": 5203,
+            "messageTokens": 5758
+          }
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 17,
+        "val": null
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 6,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 16
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 17,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "userQuestions": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "inheritedEventCount": 0,
+          "timed": false,
+          "questions": {
+            "active": [],
+            "settled": []
+          }
+        }
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "preset": "workspace-write",
+          "sandbox": "workspace-write",
+          "approval": "ask",
+          "seeded": false
+        }
+      },
+      "workingDirectory": {
+        "ver": 1,
+        "seq": 17,
+        "val": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\omb-acp-memory-c9CluT"
+      },
+      "subagentCatalog": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 17,
+        "val": {}
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 17,
+        "val": null
+      }
+    }
+  }
+}

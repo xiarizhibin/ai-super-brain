@@ -1,0 +1,465 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1793822588531,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 135,
+        "val": "DeepSeek 502 proxy error debugging"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 135,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "unexpected status 502 Bad Gateway: CC Switch local proxy failed while handling Codex endpoint /responses. Provider: DeepSeek; model: deepseek-v4-flash; cause: 转发失败: 上游连接失败: error sending request, url: http://127.0.0.1:15721/v1/responses"
+          },
+          "count": 2,
+          "lastSeq": 38
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 135,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 135,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 135,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 135,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 52378,
+            "outputTokens": 10170,
+            "cacheReadTokens": 1042560,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 17,
+            "buckets": {
+              "uncachedInputTokens": 701,
+              "outputTokens": 1086,
+              "cacheReadTokens": 80128,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 135,
+        "val": {
+          "surfaceTokens": 47334,
+          "contextWindow": 1000000,
+          "pressureTokens": 80829,
+          "sampledSurfaceTokens": 46737
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 135,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 67,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1606,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 259,
+              "system": false
+            },
+            {
+              "seq": 21,
+              "heuristicTokens": 94,
+              "system": false
+            },
+            {
+              "seq": 23,
+              "heuristicTokens": 675,
+              "system": false
+            },
+            {
+              "seq": 28,
+              "heuristicTokens": 431,
+              "system": false
+            },
+            {
+              "seq": 32,
+              "heuristicTokens": 12491,
+              "system": false
+            },
+            {
+              "seq": 34,
+              "heuristicTokens": 162,
+              "system": false
+            },
+            {
+              "seq": 38,
+              "heuristicTokens": 11,
+              "system": false
+            },
+            {
+              "seq": 40,
+              "heuristicTokens": 488,
+              "system": false
+            },
+            {
+              "seq": 42,
+              "heuristicTokens": 97,
+              "system": false
+            },
+            {
+              "seq": 44,
+              "heuristicTokens": 599,
+              "system": false
+            },
+            {
+              "seq": 48,
+              "heuristicTokens": 246,
+              "system": false
+            },
+            {
+              "seq": 50,
+              "heuristicTokens": 12491,
+              "system": false
+            },
+            {
+              "seq": 52,
+              "heuristicTokens": 116,
+              "system": false
+            },
+            {
+              "seq": 56,
+              "heuristicTokens": 141,
+              "system": false
+            },
+            {
+              "seq": 58,
+              "heuristicTokens": 99,
+              "system": false
+            },
+            {
+              "seq": 62,
+              "heuristicTokens": 202,
+              "system": false
+            },
+            {
+              "seq": 64,
+              "heuristicTokens": 340,
+              "system": false
+            },
+            {
+              "seq": 68,
+              "heuristicTokens": 72,
+              "system": false
+            },
+            {
+              "seq": 70,
+              "heuristicTokens": 2449,
+              "system": false
+            },
+            {
+              "seq": 74,
+              "heuristicTokens": 595,
+              "system": false
+            },
+            {
+              "seq": 76,
+              "heuristicTokens": 83,
+              "system": false
+            },
+            {
+              "seq": 78,
+              "heuristicTokens": 95,
+              "system": false
+            },
+            {
+              "seq": 82,
+              "heuristicTokens": 415,
+              "system": false
+            },
+            {
+              "seq": 84,
+              "heuristicTokens": 20,
+              "system": false
+            },
+            {
+              "seq": 86,
+              "heuristicTokens": 160,
+              "system": false
+            },
+            {
+              "seq": 90,
+              "heuristicTokens": 431,
+              "system": false
+            },
+            {
+              "seq": 92,
+              "heuristicTokens": 69,
+              "system": false
+            },
+            {
+              "seq": 96,
+              "heuristicTokens": 279,
+              "system": false
+            },
+            {
+              "seq": 98,
+              "heuristicTokens": 22,
+              "system": false
+            },
+            {
+              "seq": 102,
+              "heuristicTokens": 467,
+              "system": false
+            },
+            {
+              "seq": 104,
+              "heuristicTokens": 48,
+              "system": false
+            },
+            {
+              "seq": 108,
+              "heuristicTokens": 330,
+              "system": false
+            },
+            {
+              "seq": 110,
+              "heuristicTokens": 460,
+              "system": false
+            },
+            {
+              "seq": 114,
+              "heuristicTokens": 332,
+              "system": false
+            },
+            {
+              "seq": 116,
+              "heuristicTokens": 508,
+              "system": false
+            },
+            {
+              "seq": 120,
+              "heuristicTokens": 647,
+              "system": false
+            },
+            {
+              "seq": 122,
+              "heuristicTokens": 57,
+              "system": false
+            },
+            {
+              "seq": 126,
+              "heuristicTokens": 227,
+              "system": false
+            },
+            {
+              "seq": 128,
+              "heuristicTokens": 351,
+              "system": false
+            },
+            {
+              "seq": 132,
+              "heuristicTokens": 597,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 40017
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 135,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 135,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 135,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 135,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 135,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 130,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 133
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 135,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 135,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "unexpected status 502 Bad Gateway: CC Switch loca…",
+              "response": "修好了。错误与模型、密钥、余额都无关，问题出在**系统代理指向了一个已经停止运行的本地代理端口**。 ## 出了什么问题 链路是：Codex → `127.0.0.1:15721`(cc-switch) → `https://api.de…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 135,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 135,
+        "val": {
+          "turns": 1,
+          "steps": 17,
+          "llmMs": 64761,
+          "toolMs": 179234,
+          "ttftMs": 20640,
+          "ttftSteps": 17,
+          "decodeMs": 44121,
+          "decodeTokens": 10170,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 135,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 135,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 135,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 135,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 135,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 135,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1793822653659
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 135,
+        "val": null
+      }
+    }
+  }
+}

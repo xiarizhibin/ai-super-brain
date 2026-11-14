@@ -1,0 +1,320 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794555193398,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 47,
+        "val": "修改 HUD"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 47,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "把 HUD 改成……"
+          },
+          "count": 2,
+          "lastSeq": 40
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 47,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 47,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 47,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 47,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 102772,
+            "outputTokens": 655,
+            "cacheReadTokens": 89600,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 2,
+            "step": 1,
+            "buckets": {
+              "uncachedInputTokens": 50223,
+              "outputTokens": 301,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 47,
+        "val": {
+          "surfaceTokens": 28006,
+          "contextWindow": 272000,
+          "pressureTokens": 50223,
+          "sampledSurfaceTokens": 27932
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 47,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7358,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 11,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1857,
+              "system": false
+            },
+            {
+              "seq": 17,
+              "heuristicTokens": 39,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 4709,
+              "system": false
+            },
+            {
+              "seq": 22,
+              "heuristicTokens": 34,
+              "system": false
+            },
+            {
+              "seq": 24,
+              "heuristicTokens": 619,
+              "system": false
+            },
+            {
+              "seq": 27,
+              "heuristicTokens": 22,
+              "system": false
+            },
+            {
+              "seq": 29,
+              "heuristicTokens": 12491,
+              "system": false
+            },
+            {
+              "seq": 32,
+              "heuristicTokens": 51,
+              "system": false
+            },
+            {
+              "seq": 40,
+              "heuristicTokens": 11,
+              "system": false
+            },
+            {
+              "seq": 41,
+              "heuristicTokens": 42,
+              "system": false
+            },
+            {
+              "seq": 44,
+              "heuristicTokens": 74,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7358,
+            "toolsTokens": 16930,
+            "messageTokens": 20648
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 47,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 47,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 47,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 47,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 47,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 39,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 45
+          },
+          "lastTurn": 2
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 47,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 47,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "把 HUD 改成……",
+              "response": "HUD 当前是「顶部右侧、简约分段环、显示数值」样式；悬停面板为常规纵向列表。 你想改成什么效果？直接接着描述即可，例如： - “极简圆环，放左上角” - “赛博蓝色刘海 HUD” - “只显示 Codex 和 DeepSeek” - “…"
+            },
+            {
+              "turn": 2,
+              "seq": 37,
+              "prompt": "如何批量删除工作区会话",
+              "response": "目前 Agent HUD 的会话工具只支持查看、筛选和打开会话，没有批量删除接口。批量清理请在 DSH 会话管理界面操作： 1. 打开左侧「会话」或「Sessions」。 2. 将范围切换为「全部」。 3. 用工作区/项目筛选器选择目标工…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 47,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 47,
+        "val": {
+          "turns": 2,
+          "steps": 5,
+          "llmMs": 33537,
+          "toolMs": 204,
+          "ttftMs": 25004,
+          "ttftSteps": 5,
+          "decodeMs": 8533,
+          "decodeTokens": 655,
+          "lastTurn": 2,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 47,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 47,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 47,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 47,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 47,
+        "val": {
+          "lastUsed": {
+            "provider": "magpie-responses",
+            "model": "codex/gpt-5.6-luna"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 47,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1794590433658
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 47,
+        "val": null
+      }
+    }
+  }
+}

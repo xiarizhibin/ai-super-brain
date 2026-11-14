@@ -1,0 +1,635 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1793859565363,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 239,
+        "val": "部署 Xray 免费节点并生成扫码链接"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 239,
+        "val": {
+          "first": {
+            "seq": 9,
+            "text": "\"帮我注册 https://cloady.com，邮箱验证码登录。选美西 usw1 区域，要永久免费那一档，不绑卡。部署 xray，协议用 VLESS+WS+TLS，容器内监听 3000 端口，对外走 443。注意官方 xray 镜像没有 shell，要用多阶段 Dockerfile 把二进制拷进 Alpine。做好后把节点链接和链接二维码发我，要支持vpn软件扫码导入。\""
+          },
+          "count": 2,
+          "lastSeq": 233
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 239,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 239,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 239,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 239,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 28371,
+            "outputTokens": 8711,
+            "cacheReadTokens": 1204992,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 35,
+            "buckets": {
+              "uncachedInputTokens": 134,
+              "outputTokens": 1101,
+              "cacheReadTokens": 52992,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 239,
+        "val": {
+          "surfaceTokens": 34861,
+          "contextWindow": 1000000,
+          "pressureTokens": 53126,
+          "sampledSurfaceTokens": 34207
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 239,
+        "val": {
+          "nodes": [
+            {
+              "seq": 8,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 55,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 12,
+              "heuristicTokens": 1606,
+              "system": false
+            },
+            {
+              "seq": 20,
+              "heuristicTokens": 173,
+              "system": false
+            },
+            {
+              "seq": 22,
+              "heuristicTokens": 55,
+              "system": false
+            },
+            {
+              "seq": 24,
+              "heuristicTokens": 88,
+              "system": false
+            },
+            {
+              "seq": 28,
+              "heuristicTokens": 27,
+              "system": false
+            },
+            {
+              "seq": 30,
+              "heuristicTokens": 21,
+              "system": false
+            },
+            {
+              "seq": 34,
+              "heuristicTokens": 23,
+              "system": false
+            },
+            {
+              "seq": 36,
+              "heuristicTokens": 56,
+              "system": false
+            },
+            {
+              "seq": 40,
+              "heuristicTokens": 22,
+              "system": false
+            },
+            {
+              "seq": 42,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 46,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 48,
+              "heuristicTokens": 68,
+              "system": false
+            },
+            {
+              "seq": 52,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 54,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 58,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 60,
+              "heuristicTokens": 68,
+              "system": false
+            },
+            {
+              "seq": 64,
+              "heuristicTokens": 30,
+              "system": false
+            },
+            {
+              "seq": 66,
+              "heuristicTokens": 34,
+              "system": false
+            },
+            {
+              "seq": 70,
+              "heuristicTokens": 37,
+              "system": false
+            },
+            {
+              "seq": 72,
+              "heuristicTokens": 109,
+              "system": false
+            },
+            {
+              "seq": 76,
+              "heuristicTokens": 46,
+              "system": false
+            },
+            {
+              "seq": 78,
+              "heuristicTokens": 56,
+              "system": false
+            },
+            {
+              "seq": 82,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 84,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 88,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 90,
+              "heuristicTokens": 68,
+              "system": false
+            },
+            {
+              "seq": 94,
+              "heuristicTokens": 343,
+              "system": false
+            },
+            {
+              "seq": 96,
+              "heuristicTokens": 53,
+              "system": false
+            },
+            {
+              "seq": 100,
+              "heuristicTokens": 145,
+              "system": false
+            },
+            {
+              "seq": 102,
+              "heuristicTokens": 144,
+              "system": false
+            },
+            {
+              "seq": 104,
+              "heuristicTokens": 2341,
+              "system": false
+            },
+            {
+              "seq": 108,
+              "heuristicTokens": 545,
+              "system": false
+            },
+            {
+              "seq": 110,
+              "heuristicTokens": 36,
+              "system": false
+            },
+            {
+              "seq": 114,
+              "heuristicTokens": 185,
+              "system": false
+            },
+            {
+              "seq": 116,
+              "heuristicTokens": 66,
+              "system": false
+            },
+            {
+              "seq": 120,
+              "heuristicTokens": 219,
+              "system": false
+            },
+            {
+              "seq": 122,
+              "heuristicTokens": 56,
+              "system": false
+            },
+            {
+              "seq": 126,
+              "heuristicTokens": 134,
+              "system": false
+            },
+            {
+              "seq": 128,
+              "heuristicTokens": 9,
+              "system": false
+            },
+            {
+              "seq": 132,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 134,
+              "heuristicTokens": 34,
+              "system": false
+            },
+            {
+              "seq": 138,
+              "heuristicTokens": 37,
+              "system": false
+            },
+            {
+              "seq": 140,
+              "heuristicTokens": 109,
+              "system": false
+            },
+            {
+              "seq": 144,
+              "heuristicTokens": 24,
+              "system": false
+            },
+            {
+              "seq": 146,
+              "heuristicTokens": 18,
+              "system": false
+            },
+            {
+              "seq": 150,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 152,
+              "heuristicTokens": 68,
+              "system": false
+            },
+            {
+              "seq": 156,
+              "heuristicTokens": 373,
+              "system": false
+            },
+            {
+              "seq": 158,
+              "heuristicTokens": 16,
+              "system": false
+            },
+            {
+              "seq": 160,
+              "heuristicTokens": 595,
+              "system": false
+            },
+            {
+              "seq": 164,
+              "heuristicTokens": 61,
+              "system": false
+            },
+            {
+              "seq": 166,
+              "heuristicTokens": 12491,
+              "system": false
+            },
+            {
+              "seq": 170,
+              "heuristicTokens": 91,
+              "system": false
+            },
+            {
+              "seq": 172,
+              "heuristicTokens": 695,
+              "system": false
+            },
+            {
+              "seq": 176,
+              "heuristicTokens": 506,
+              "system": false
+            },
+            {
+              "seq": 178,
+              "heuristicTokens": 246,
+              "system": false
+            },
+            {
+              "seq": 182,
+              "heuristicTokens": 340,
+              "system": false
+            },
+            {
+              "seq": 184,
+              "heuristicTokens": 112,
+              "system": false
+            },
+            {
+              "seq": 188,
+              "heuristicTokens": 290,
+              "system": false
+            },
+            {
+              "seq": 190,
+              "heuristicTokens": 150,
+              "system": false
+            },
+            {
+              "seq": 194,
+              "heuristicTokens": 304,
+              "system": false
+            },
+            {
+              "seq": 196,
+              "heuristicTokens": 1676,
+              "system": false
+            },
+            {
+              "seq": 200,
+              "heuristicTokens": 367,
+              "system": false
+            },
+            {
+              "seq": 202,
+              "heuristicTokens": 263,
+              "system": false
+            },
+            {
+              "seq": 206,
+              "heuristicTokens": 16,
+              "system": false
+            },
+            {
+              "seq": 208,
+              "heuristicTokens": 55,
+              "system": false
+            },
+            {
+              "seq": 212,
+              "heuristicTokens": 21,
+              "system": false
+            },
+            {
+              "seq": 214,
+              "heuristicTokens": 21,
+              "system": false
+            },
+            {
+              "seq": 218,
+              "heuristicTokens": 29,
+              "system": false
+            },
+            {
+              "seq": 220,
+              "heuristicTokens": 58,
+              "system": false
+            },
+            {
+              "seq": 224,
+              "heuristicTokens": 18,
+              "system": false
+            },
+            {
+              "seq": 229,
+              "heuristicTokens": 18,
+              "system": false
+            },
+            {
+              "seq": 233,
+              "heuristicTokens": 12,
+              "system": false
+            },
+            {
+              "seq": 235,
+              "heuristicTokens": 635,
+              "system": false
+            },
+            {
+              "seq": 237,
+              "heuristicTokens": 19,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 27544
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 239,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 239,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 239,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 239,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 239,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 232,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 238
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 239,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 239,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 5,
+              "prompt": "\"帮我注册 https://cloady.com，邮箱验证码登录。选美西 usw1 区域，要永久免…",
+              "response": ""
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 239,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 239,
+        "val": {
+          "turns": 1,
+          "steps": 35,
+          "llmMs": 135080,
+          "toolMs": 555167,
+          "ttftMs": 63090,
+          "ttftSteps": 35,
+          "decodeMs": 71990,
+          "decodeTokens": 8711,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 239,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 239,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 239,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 239,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 239,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 239,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1793904532399
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 239,
+        "val": null
+      }
+    }
+  }
+}

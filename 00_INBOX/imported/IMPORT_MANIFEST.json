@@ -1,0 +1,41 @@
+[
+  {
+    "imported_at": "2026-11-15T00:11:41",
+    "policy": "text-only, redacted, inbox-only"
+  },
+  {
+    "source": "claude",
+    "path": "C:\\Users\\Administrator\\.claude\\history.jsonl",
+    "bytes": 4235
+  },
+  {
+    "source": "deepseek-harness",
+    "path": "C:\\Users\\Administrator\\.dsh\\storages\\session_projcache\\sessions",
+    "files": 168,
+    "bytes": 4410127
+  },
+  {
+    "source": "kun",
+    "path": "C:\\Users\\Administrator\\.kun\\data\\threads",
+    "files": 49,
+    "bytes": 41663526
+  },
+  {
+    "source": "openmausbot",
+    "path": "C:\\Users\\Administrator\\.openmausbot\\messages.db",
+    "rows": 3229,
+    "bytes": 720153
+  },
+  {
+    "source": "openclaw",
+    "path": "C:\\Users\\Administrator\\.openclaw\\agents\\main\\agent\\openclaw-agent.sqlite",
+    "rows": 19558,
+    "bytes": 12582934
+  },
+  {
+    "source": "workbuddy",
+    "path": "C:\\Users\\Administrator\\.workbuddy",
+    "files": 11,
+    "bytes": 4785
+  }
+]

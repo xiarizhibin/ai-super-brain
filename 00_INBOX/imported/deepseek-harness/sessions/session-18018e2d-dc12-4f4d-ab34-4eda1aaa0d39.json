@@ -1,0 +1,300 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1792867170571,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 47,
+        "val": "屏幕信息提取软件方案设计"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 47,
+        "val": {
+          "first": {
+            "seq": 18,
+            "text": "你制作一款可以从任何电子屏幕获取屏幕信息的软件，先把你制作的方式和思路，功能实现的路径和技术栈，分析告诉我，我确定后才能开始制作"
+          },
+          "count": 1,
+          "lastSeq": 18
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 47,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 47,
+        "val": "workspace-write"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 47,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 47,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 17970,
+            "outputTokens": 10803,
+            "cacheReadTokens": 67968,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 3,
+            "buckets": {
+              "uncachedInputTokens": 218,
+              "outputTokens": 2327,
+              "cacheReadTokens": 33152,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 47,
+        "val": {
+          "surfaceTokens": 16309,
+          "contextWindow": 1000000,
+          "pressureTokens": 33370,
+          "sampledSurfaceTokens": 15045
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 47,
+        "val": {
+          "nodes": [
+            {
+              "seq": 16,
+              "heuristicTokens": 7288,
+              "system": true
+            },
+            {
+              "seq": 17,
+              "heuristicTokens": 26,
+              "system": false
+            },
+            {
+              "seq": 18,
+              "heuristicTokens": 24,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 137,
+              "system": false
+            },
+            {
+              "seq": 20,
+              "heuristicTokens": 1795,
+              "system": false
+            },
+            {
+              "seq": 21,
+              "heuristicTokens": 73,
+              "system": false
+            },
+            {
+              "seq": 29,
+              "heuristicTokens": 2407,
+              "system": false
+            },
+            {
+              "seq": 31,
+              "heuristicTokens": 62,
+              "system": false
+            },
+            {
+              "seq": 33,
+              "heuristicTokens": 130,
+              "system": false
+            },
+            {
+              "seq": 37,
+              "heuristicTokens": 3054,
+              "system": false
+            },
+            {
+              "seq": 39,
+              "heuristicTokens": 49,
+              "system": false
+            },
+            {
+              "seq": 43,
+              "heuristicTokens": 1264,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7288,
+            "toolsTokens": 14399,
+            "messageTokens": 9021
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 47,
+        "val": "cordis"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 47,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 47,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 47,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 47,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 41,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 44
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 47,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 47,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 12,
+              "prompt": "你制作一款可以从任何电子屏幕获取屏幕信息的软件，先把你制作的方式和思路，功能实现的路径和技术栈，分…",
+              "response": "## 先说清楚：“任何电子屏幕”其实是 4 个完全不同的技术问题 | 类别 | 对象 | 拿帧方式 | 核心 API | |---|---|---|---| | **A 本机屏幕** | 自己这台 PC | 直接从系统合成器读取帧 | D…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 47,
+        "val": {
+          "preset": "workspace-write",
+          "sandbox": "workspace-write",
+          "approval": "ask",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 47,
+        "val": {
+          "turns": 1,
+          "steps": 3,
+          "llmMs": 65462,
+          "toolMs": 1893,
+          "ttftMs": 3346,
+          "ttftSteps": 3,
+          "decodeMs": 62116,
+          "decodeTokens": 10803,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 47,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 47,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 47,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 47,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 47,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 47,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1792867641060
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 47,
+        "val": null
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "pid": 17848,
+  "lastHeartbeat": 1787184986829,
+  "sessionId": "interactive-17848",
+  "cwd": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\workbuddy-host-cli\\[REDACTED_LONG_TOKEN]",
+  "startedAt": 1787164583987,
+  "kind": "interactive",
+  "url": "http://127.0.0.1:63212",
+  "endpoint": "http://127.0.0.1:63212",
+  "mode": "local",
+  "version": "2.115.0",
+  "os": "win32",
+  "arch": "x64",
+  "hostname": "BF-202312190112",
+  "updatedAt": 1787184986829
+}

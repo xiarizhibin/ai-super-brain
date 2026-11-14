@@ -1,0 +1,278 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794187793759,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 59,
+        "val": "你好"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 59,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "你好"
+          },
+          "count": 2,
+          "lastSeq": 39
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 59,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 59,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 59,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 59,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 0,
+            "outputTokens": 0,
+            "cacheReadTokens": 0,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 2,
+            "step": 1,
+            "buckets": {
+              "uncachedInputTokens": 0,
+              "outputTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 59,
+        "val": {
+          "surfaceTokens": 9792,
+          "contextWindow": 96000,
+          "pressureTokens": 0,
+          "sampledSurfaceTokens": 9792
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 59,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 9,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1769,
+              "system": false
+            },
+            {
+              "seq": 39,
+              "heuristicTokens": 9,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 2475
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 59,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 59,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 59,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 59,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 59,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 38,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 57
+          },
+          "lastTurn": 2
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 59,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 59,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "你好",
+              "response": ""
+            },
+            {
+              "turn": 2,
+              "seq": 36,
+              "prompt": "你好",
+              "response": ""
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 59,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": false
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 59,
+        "val": {
+          "turns": 2,
+          "steps": 2,
+          "llmMs": 0,
+          "toolMs": 0,
+          "ttftMs": 0,
+          "ttftSteps": 0,
+          "decodeMs": 0,
+          "decodeTokens": 0,
+          "lastTurn": 2,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 59,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 59,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 59,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 59,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 59,
+        "val": {
+          "lastUsed": {
+            "provider": "magpie",
+            "model": "kaggle/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.Q4_K_M"
+          },
+          "pending": {
+            "provider": "magpie-responses",
+            "model": "codex/gpt-5.6-luna"
+          }
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 59,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1794187905384
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 59,
+        "val": null
+      }
+    }
+  }
+}

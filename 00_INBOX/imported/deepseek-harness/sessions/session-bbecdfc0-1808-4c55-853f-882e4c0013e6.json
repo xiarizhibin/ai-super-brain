@@ -1,0 +1,415 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1793602259914,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 104,
+        "val": "分析 OpenMontage 安装与适用 agent"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 104,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "https://github.com/calesthio/OpenMontage分析这个仓库项目要如何安装和使用，安装在本机中，配合什么agent更合适，你先分析清楚这些要求，然后告诉我，我再决定如何去安装"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 104,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 104,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 104,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 104,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 78439,
+            "outputTokens": 9430,
+            "cacheReadTokens": 597760,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 10,
+            "buckets": {
+              "uncachedInputTokens": 162,
+              "outputTokens": 4896,
+              "cacheReadTokens": 102528,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 104,
+        "val": {
+          "surfaceTokens": 79499,
+          "contextWindow": 1000000,
+          "pressureTokens": 102690,
+          "sampledSurfaceTokens": 76568
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 104,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 34,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 1735,
+              "system": false
+            },
+            {
+              "seq": 18,
+              "heuristicTokens": 107,
+              "system": false
+            },
+            {
+              "seq": 20,
+              "heuristicTokens": 55,
+              "system": false
+            },
+            {
+              "seq": 22,
+              "heuristicTokens": 1499,
+              "system": false
+            },
+            {
+              "seq": 26,
+              "heuristicTokens": 95,
+              "system": false
+            },
+            {
+              "seq": 29,
+              "heuristicTokens": 10692,
+              "system": false
+            },
+            {
+              "seq": 30,
+              "heuristicTokens": 8165,
+              "system": false
+            },
+            {
+              "seq": 34,
+              "heuristicTokens": 293,
+              "system": false
+            },
+            {
+              "seq": 36,
+              "heuristicTokens": 208,
+              "system": false
+            },
+            {
+              "seq": 38,
+              "heuristicTokens": 1888,
+              "system": false
+            },
+            {
+              "seq": 42,
+              "heuristicTokens": 295,
+              "system": false
+            },
+            {
+              "seq": 47,
+              "heuristicTokens": 185,
+              "system": false
+            },
+            {
+              "seq": 48,
+              "heuristicTokens": 275,
+              "system": false
+            },
+            {
+              "seq": 49,
+              "heuristicTokens": 151,
+              "system": false
+            },
+            {
+              "seq": 50,
+              "heuristicTokens": 146,
+              "system": false
+            },
+            {
+              "seq": 54,
+              "heuristicTokens": 264,
+              "system": false
+            },
+            {
+              "seq": 58,
+              "heuristicTokens": 12491,
+              "system": false
+            },
+            {
+              "seq": 59,
+              "heuristicTokens": 954,
+              "system": false
+            },
+            {
+              "seq": 60,
+              "heuristicTokens": 11987,
+              "system": false
+            },
+            {
+              "seq": 64,
+              "heuristicTokens": 975,
+              "system": false
+            },
+            {
+              "seq": 66,
+              "heuristicTokens": 72,
+              "system": false
+            },
+            {
+              "seq": 68,
+              "heuristicTokens": 12491,
+              "system": false
+            },
+            {
+              "seq": 72,
+              "heuristicTokens": 521,
+              "system": false
+            },
+            {
+              "seq": 74,
+              "heuristicTokens": 343,
+              "system": false
+            },
+            {
+              "seq": 78,
+              "heuristicTokens": 279,
+              "system": false
+            },
+            {
+              "seq": 81,
+              "heuristicTokens": 1770,
+              "system": false
+            },
+            {
+              "seq": 82,
+              "heuristicTokens": 281,
+              "system": false
+            },
+            {
+              "seq": 86,
+              "heuristicTokens": 822,
+              "system": false
+            },
+            {
+              "seq": 88,
+              "heuristicTokens": 72,
+              "system": false
+            },
+            {
+              "seq": 95,
+              "heuristicTokens": 2811,
+              "system": false
+            },
+            {
+              "seq": 97,
+              "heuristicTokens": 33,
+              "system": false
+            },
+            {
+              "seq": 101,
+              "heuristicTokens": 87,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 72182
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 104,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 104,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 104,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 104,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 104,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 99,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 102
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 104,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 104,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "https://github.com/calesthio/OpenMontage分析这个仓库项目要…",
+              "response": "你没勾选——理解，这次就到"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 104,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 104,
+        "val": {
+          "turns": 1,
+          "steps": 11,
+          "llmMs": 95979,
+          "toolMs": 726880,
+          "ttftMs": 46068,
+          "ttftSteps": 11,
+          "decodeMs": 49272,
+          "decodeTokens": 9430,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 104,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 104,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 104,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 104,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 104,
+        "val": {
+          "lastUsed": {
+            "provider": "deepseek-official",
+            "model": "deepseek-flash",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 104,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1793602331909
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 104,
+        "val": null
+      }
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794286829105,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 27,
+        "val": "你还能教我什么知识，我现在"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 27,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "你还能教我什么知识，我现在很穷，处在老挝万象，很久没有去工作了，有什么方式可以赚钱"
+          },
+          "count": 2,
+          "lastSeq": 23
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 27,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 27,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 27,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 27,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 3104,
+            "outputTokens": 3307,
+            "cacheReadTokens": 20826,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 1,
+            "buckets": {
+              "uncachedInputTokens": 3104,
+              "outputTokens": 3307,
+              "cacheReadTokens": 20826,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 27,
+        "val": {
+          "surfaceTokens": 13486,
+          "contextWindow": 262144,
+          "pressureTokens": 23930,
+          "sampledSurfaceTokens": 9793
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 27,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 19,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1769,
+              "system": false
+            },
+            {
+              "seq": 16,
+              "heuristicTokens": 1648,
+              "system": false
+            },
+            {
+              "seq": 23,
+              "heuristicTokens": 18,
+              "system": false
+            },
+            {
+              "seq": 24,
+              "heuristicTokens": 2027,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 6169
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 27,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 27,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 27,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 27,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 27,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 22,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 25
+          },
+          "lastTurn": 2
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 27,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 27,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "你还能教我什么知识，我现在很穷，处在老挝万象，很久没有去工作了，有什么方式可以赚钱",
+              "response": "在老挝万象，没有信用卡、手机号、域名，依然有可行的赚钱路径。核心是：**用免费/开放资源完成最小可交付**，而不是先花钱。以下是当前（2026 年）最靠谱、上手快、零成本的方式，按启动难度从高到低： --- ## 1. 远程兼职/自由职业…"
+            },
+            {
+              "turn": 2,
+              "seq": 20,
+              "prompt": "我利用ai现在的发展趋势，我可以使用ai获取到很多不一样的知识，你能教我什么",
+              "response": "既然你身处老挝万象，且想利用AI获取知识来赚钱，我将直接给你一套**“AI + 零成本”的知识获取与变现路径**。这些知识不是教科书上的，而是**2026年真实可用的操作细节**，结合你所在的地区和网络条件。 --- ## 1. 用AI快…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 27,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 27,
+        "val": {
+          "turns": 2,
+          "steps": 2,
+          "llmMs": 249589,
+          "toolMs": 0,
+          "ttftMs": 9710,
+          "ttftSteps": 2,
+          "decodeMs": 98117,
+          "decodeTokens": 3307,
+          "lastTurn": 2,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 27,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 27,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 27,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 27,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 27,
+        "val": {
+          "lastUsed": {
+            "provider": "magpie",
+            "model": "kaggle-deepseek/Model: /kaggle/input/datasets/zhibinxiong/deepseek-v4-q4-k-m/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.Q4_K_M.gguf"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 27,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1794287050740
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 27,
+        "val": null
+      }
+    }
+  }
+}

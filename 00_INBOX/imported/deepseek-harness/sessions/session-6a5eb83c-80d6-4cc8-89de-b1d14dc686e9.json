@@ -1,0 +1,550 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794536864133,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 162,
+        "val": "检查X账号近3天发帖评论数量"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 162,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "检查登陆的X账号最3天发布了多少篇帖子和评论了他人多少篇信息"
+          },
+          "count": 6,
+          "lastSeq": 128
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 162,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 162,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 162,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 162,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 40001,
+            "outputTokens": 2919,
+            "cacheReadTokens": 825600,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 6,
+            "step": 7,
+            "buckets": {
+              "uncachedInputTokens": 351,
+              "outputTokens": 347,
+              "cacheReadTokens": 36224,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 162,
+        "val": {
+          "surfaceTokens": 19802,
+          "contextWindow": 272000,
+          "pressureTokens": 36575,
+          "sampledSurfaceTokens": 19713
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 162,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 16,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1726,
+              "system": false
+            },
+            {
+              "seq": 17,
+              "heuristicTokens": 50,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 1190,
+              "system": false
+            },
+            {
+              "seq": 22,
+              "heuristicTokens": 33,
+              "system": false
+            },
+            {
+              "seq": 24,
+              "heuristicTokens": 619,
+              "system": false
+            },
+            {
+              "seq": 27,
+              "heuristicTokens": 65,
+              "system": false
+            },
+            {
+              "seq": 29,
+              "heuristicTokens": 3967,
+              "system": false
+            },
+            {
+              "seq": 32,
+              "heuristicTokens": 69,
+              "system": false
+            },
+            {
+              "seq": 34,
+              "heuristicTokens": 267,
+              "system": false
+            },
+            {
+              "seq": 37,
+              "heuristicTokens": 33,
+              "system": false
+            },
+            {
+              "seq": 39,
+              "heuristicTokens": 21,
+              "system": false
+            },
+            {
+              "seq": 42,
+              "heuristicTokens": 30,
+              "system": false
+            },
+            {
+              "seq": 44,
+              "heuristicTokens": 56,
+              "system": false
+            },
+            {
+              "seq": 47,
+              "heuristicTokens": 21,
+              "system": false
+            },
+            {
+              "seq": 49,
+              "heuristicTokens": 739,
+              "system": false
+            },
+            {
+              "seq": 52,
+              "heuristicTokens": 101,
+              "system": false
+            },
+            {
+              "seq": 54,
+              "heuristicTokens": 104,
+              "system": false
+            },
+            {
+              "seq": 57,
+              "heuristicTokens": 62,
+              "system": false
+            },
+            {
+              "seq": 64,
+              "heuristicTokens": 12,
+              "system": false
+            },
+            {
+              "seq": 65,
+              "heuristicTokens": 46,
+              "system": false
+            },
+            {
+              "seq": 67,
+              "heuristicTokens": 55,
+              "system": false
+            },
+            {
+              "seq": 70,
+              "heuristicTokens": 39,
+              "system": false
+            },
+            {
+              "seq": 72,
+              "heuristicTokens": 62,
+              "system": false
+            },
+            {
+              "seq": 75,
+              "heuristicTokens": 61,
+              "system": false
+            },
+            {
+              "seq": 82,
+              "heuristicTokens": 9,
+              "system": false
+            },
+            {
+              "seq": 83,
+              "heuristicTokens": 55,
+              "system": false
+            },
+            {
+              "seq": 85,
+              "heuristicTokens": 62,
+              "system": false
+            },
+            {
+              "seq": 88,
+              "heuristicTokens": 74,
+              "system": false
+            },
+            {
+              "seq": 90,
+              "heuristicTokens": 34,
+              "system": false
+            },
+            {
+              "seq": 93,
+              "heuristicTokens": 57,
+              "system": false
+            },
+            {
+              "seq": 101,
+              "heuristicTokens": 9,
+              "system": false
+            },
+            {
+              "seq": 103,
+              "heuristicTokens": 56,
+              "system": false
+            },
+            {
+              "seq": 105,
+              "heuristicTokens": 62,
+              "system": false
+            },
+            {
+              "seq": 108,
+              "heuristicTokens": 84,
+              "system": false
+            },
+            {
+              "seq": 110,
+              "heuristicTokens": 729,
+              "system": false
+            },
+            {
+              "seq": 113,
+              "heuristicTokens": 85,
+              "system": false
+            },
+            {
+              "seq": 120,
+              "heuristicTokens": 15,
+              "system": false
+            },
+            {
+              "seq": 121,
+              "heuristicTokens": 78,
+              "system": false
+            },
+            {
+              "seq": 128,
+              "heuristicTokens": 10,
+              "system": false
+            },
+            {
+              "seq": 129,
+              "heuristicTokens": 79,
+              "system": false
+            },
+            {
+              "seq": 131,
+              "heuristicTokens": 34,
+              "system": false
+            },
+            {
+              "seq": 134,
+              "heuristicTokens": 102,
+              "system": false
+            },
+            {
+              "seq": 136,
+              "heuristicTokens": 11,
+              "system": false
+            },
+            {
+              "seq": 139,
+              "heuristicTokens": 39,
+              "system": false
+            },
+            {
+              "seq": 141,
+              "heuristicTokens": 50,
+              "system": false
+            },
+            {
+              "seq": 144,
+              "heuristicTokens": 33,
+              "system": false
+            },
+            {
+              "seq": 146,
+              "heuristicTokens": 21,
+              "system": false
+            },
+            {
+              "seq": 149,
+              "heuristicTokens": 39,
+              "system": false
+            },
+            {
+              "seq": 151,
+              "heuristicTokens": 62,
+              "system": false
+            },
+            {
+              "seq": 154,
+              "heuristicTokens": 83,
+              "system": false
+            },
+            {
+              "seq": 156,
+              "heuristicTokens": 292,
+              "system": false
+            },
+            {
+              "seq": 159,
+              "heuristicTokens": 89,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 12485
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 162,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 162,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 162,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 162,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 162,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 158,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 160
+          },
+          "lastTurn": 6
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 162,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 162,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "检查登陆的X账号最3天发布了多少篇帖子和评论了他人多少篇信息",
+              "response": "当前 X 登录流程被本机组件版本阻塞：`opencli 1.8.6` 不在 Agent Reach 支持范围内，需要升级到兼容版本后才能打开登录窗口并读取账号数据。 是否现在升级 `opencli`？升级完成后我会继续统计： - 最近 3…"
+            },
+            {
+              "turn": 2,
+              "seq": 61,
+              "prompt": "已经通过谷歌浏览器登陆x账号",
+              "response": "检测到 Google Chrome 正在运行，因此当前登录 Cookie 还不能导入到统计环境。 请先完全退出 Chrome（包括系统托盘里的后台 Chrome 进程），退出后回复“已退出”。Chrome 下次启动会恢复原来的窗口和标签页…"
+            },
+            {
+              "turn": 3,
+              "seq": 79,
+              "prompt": "已退出",
+              "response": "Chrome 仍有后台进程占用 Cookie 文件，自动优雅关闭也未成功。请打开任务管理器，结束所有 `Google Chrome` / `chrome.exe` 进程（不会删除登录数据；下次启动通常会恢复窗口），然后回复“已结束 Chr…"
+            },
+            {
+              "turn": 4,
+              "seq": 98,
+              "prompt": "已退出",
+              "response": "检测结果显示，当前仍有 Chrome 进程在运行，其中一个窗口标题是： `检查X账号近3天发帖评论数量 — DSH 本地构建 - Google Chrome` 这是当前 DSH 界面本身。要读取该 Chrome 配置里的 X 登录状态，必…"
+            },
+            {
+              "turn": 5,
+              "seq": 117,
+              "prompt": "我关闭当前DSH chrome后，如何再给你回复呢、",
+              "response": "你说得对，关闭当前 DSH Chrome 后，这个对话窗口也会暂时消失。最方便的方式是： 1. 先记住这句话：`已关闭 DSH Chrome` 2. 关闭所有 Chrome 窗口和后台进程。 3. 重新打开 DSH 页面或本地应用，回到这…"
+            },
+            {
+              "turn": 6,
+              "seq": 125,
+              "prompt": "你执行自动关闭把",
+              "response": "我已执行自动关闭，但 DSH 守护进程立即把 Chrome 窗口自动重新启动了，所以 Cookie 文件仍处于占用状态，导入没有成功。 当前状态： - Chrome 已尝试强制关闭 - DSH Chrome 已自动重启 - X 登录状态尚…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 162,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 162,
+        "val": {
+          "turns": 6,
+          "steps": 26,
+          "llmMs": 97223,
+          "toolMs": 158531,
+          "ttftMs": 68012,
+          "ttftSteps": 26,
+          "decodeMs": 29211,
+          "decodeTokens": 2919,
+          "lastTurn": 6,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 162,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 162,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 162,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 162,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 162,
+        "val": {
+          "lastUsed": {
+            "provider": "magpie-responses",
+            "model": "codex/gpt-5.6-luna",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 162,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1794537408535
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 162,
+        "val": null
+      }
+    }
+  }
+}

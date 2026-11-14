@@ -1,0 +1,420 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794459799195,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 93,
+        "val": "更新 Agent Reach"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 93,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "帮我更新 Agent Reach：https://raw.githubusercontent.com/Panniantong/agent-reach/main/docs/update.md"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 93,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 93,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 93,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 93,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 38276,
+            "outputTokens": 1917,
+            "cacheReadTokens": 401280,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 15,
+            "buckets": {
+              "uncachedInputTokens": 464,
+              "outputTokens": 552,
+              "cacheReadTokens": 35712,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 93,
+        "val": {
+          "surfaceTokens": 19404,
+          "contextWindow": 272000,
+          "pressureTokens": 36176,
+          "sampledSurfaceTokens": 19162
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 93,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 32,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1769,
+              "system": false
+            },
+            {
+              "seq": 17,
+              "heuristicTokens": 48,
+              "system": false
+            },
+            {
+              "seq": 19,
+              "heuristicTokens": 1020,
+              "system": false
+            },
+            {
+              "seq": 22,
+              "heuristicTokens": 80,
+              "system": false
+            },
+            {
+              "seq": 25,
+              "heuristicTokens": 619,
+              "system": false
+            },
+            {
+              "seq": 26,
+              "heuristicTokens": 119,
+              "system": false
+            },
+            {
+              "seq": 29,
+              "heuristicTokens": 68,
+              "system": false
+            },
+            {
+              "seq": 31,
+              "heuristicTokens": 884,
+              "system": false
+            },
+            {
+              "seq": 34,
+              "heuristicTokens": 122,
+              "system": false
+            },
+            {
+              "seq": 36,
+              "heuristicTokens": 27,
+              "system": false
+            },
+            {
+              "seq": 39,
+              "heuristicTokens": 116,
+              "system": false
+            },
+            {
+              "seq": 41,
+              "heuristicTokens": 229,
+              "system": false
+            },
+            {
+              "seq": 44,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 46,
+              "heuristicTokens": 74,
+              "system": false
+            },
+            {
+              "seq": 49,
+              "heuristicTokens": 69,
+              "system": false
+            },
+            {
+              "seq": 51,
+              "heuristicTokens": 60,
+              "system": false
+            },
+            {
+              "seq": 54,
+              "heuristicTokens": 1692,
+              "system": false
+            },
+            {
+              "seq": 55,
+              "heuristicTokens": 51,
+              "system": false
+            },
+            {
+              "seq": 57,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 60,
+              "heuristicTokens": 28,
+              "system": false
+            },
+            {
+              "seq": 62,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 65,
+              "heuristicTokens": 36,
+              "system": false
+            },
+            {
+              "seq": 67,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 70,
+              "heuristicTokens": 40,
+              "system": false
+            },
+            {
+              "seq": 72,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 75,
+              "heuristicTokens": 97,
+              "system": false
+            },
+            {
+              "seq": 77,
+              "heuristicTokens": 247,
+              "system": false
+            },
+            {
+              "seq": 80,
+              "heuristicTokens": 34,
+              "system": false
+            },
+            {
+              "seq": 82,
+              "heuristicTokens": 3214,
+              "system": false
+            },
+            {
+              "seq": 85,
+              "heuristicTokens": 79,
+              "system": false
+            },
+            {
+              "seq": 87,
+              "heuristicTokens": 129,
+              "system": false
+            },
+            {
+              "seq": 90,
+              "heuristicTokens": 242,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 12087
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 93,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 93,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 93,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 93,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 93,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 89,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 91
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 93,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 93,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "帮我更新 Agent Reach：https://raw.githubusercontent.co…",
+              "response": "Agent Reach 已更新完成。 - 版本：v1.5.0 → v1.6.1 - 安装方式：uv - 默认功能：GitHub、YouTube、B站、V2EX、网页，共 5/5 项准备成功 - 已保留配置，并移除旧版 Agent Reac…"
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 93,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": true
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 93,
+        "val": {
+          "turns": 1,
+          "steps": 15,
+          "llmMs": 112907,
+          "toolMs": 493147,
+          "ttftMs": 86768,
+          "ttftSteps": 15,
+          "decodeMs": 26139,
+          "decodeTokens": 1917,
+          "lastTurn": 1,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 93,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 93,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 93,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 93,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 93,
+        "val": {
+          "lastUsed": {
+            "provider": "magpie-responses",
+            "model": "codex/gpt-5.6-luna",
+            "reasoningEffort": "low"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 93,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1794459802595
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 93,
+        "val": null
+      }
+    }
+  }
+}

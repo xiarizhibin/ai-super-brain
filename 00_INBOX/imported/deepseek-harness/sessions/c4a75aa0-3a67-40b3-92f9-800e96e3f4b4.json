@@ -1,0 +1,188 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794106085469,
+      "cwd": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\omb-acp-memory-knFIM6",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 17,
+        "val": "You are the CAPTURE step"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "You are the CAPTURE step of a memory system for an assistant named MausBot. You have no tools. Read only what is below. Today is Sunday, 2026-11-08.\n\nThe conversation, oldest first:\nPerson: 你查查box的使用规则，是否可以作为服务器或者节点机场使用\nMausBot: **结论：不行。条款上超出授权范围，技术上也不具备条件。** **使用规则**（Simular《使用条款》，2026 年 9 月版，我今天查的）： - 第 2 条把授权限定为「内部业务或个人生产力用途」，且**不可转让、不可再授权**。把 box 当节点分给别人用、做成机场卖订阅，本质就是再授权和转售，直接违约。 - 第 4 条禁止：绕过沙箱、访问限制或速率限制；干扰本服务或第三方服务的完整性、可用性。批量代理、多人共用出口最容易碰到这两条。 - 第 12 条：怀疑违法或滥用、实质性违约时，Simular 可以直接限制或终止账号。 - 条款里没有明文写「禁止代理」，所以**自己用 box 里的浏览器访问网站**这类正常出站流量没问题；但「节点机场」是对外提供服务，明确不在这份授权里。 **技术上也做不了**（我刚在 box 上查过网络）： - box 没有公网 IP，只有本机回环和一个链路本地地址；所有监听端口都只绑在 127.0.0.1，外面**拨不进来**，做不了服务器入口。 - 出站是共享 NAT 地址（64.34.93.65），网站看到的是这个 IP，但没有端口映射，无法反向连入。 - 没人用会自动休眠，长连接会断，7×24 跑服务不现实。 **建议**：要稳定节点或公网服务器，用正经 VPS（含免费额度的也行）；box 的定位是浏览器操作、跑脚本、桌面任务这类「有人用的时候干活」的机器。如果你只是想让它当某个网站的临时出口，那属于正常用途，说一声就行。\nPerson: 节点是我自己使用，服务器也是我自己使用\nMausBot: 自己用和转售，在条款上的性质不同，但结论没变，而且卡点主要在技术： **技术上做不成「节点」或「服务器」**——这跟给谁用无关： - box 没有公网 IP，全部服务只监听 127.0.0.1，外面拨不进来；也没有端口映射可用。 - 里面的 1080 / 3128 是 Simular 自己的出站代理，只对本机开放，外面连不上。 - 没人用会自动休眠，挂着的长连接会断，做不了 7×24。 **规则上**：条款只授权「个人生产力用途」。自己的设备走自己的流量，比卖给别人风险低得多，但长期把 box 当代理出口或常驻服务器，仍不属于它设计中的用途；是否算滥用，判定权在 Simular，最坏结果是停号。这点我不能替你保证没事。 **唯一可行的架构**是：另买一台有公网 IP 的小 VPS 作为入口，让 box 主动向外建隧道挂在后面当出口。但这等于「VPS 才是节点，box 只是它后面的出口」，多一跳、box 一休眠整条就断，延迟和稳定性都吃亏，成本和直接买 VPS 差不多，不划算。 如果目标是「自己的流量从美国 IP 出去」或「有台常驻机器跑脚本」，最省事的是直接买台 VPS（每月几美元，Hetzner、RackNerd、Oracle 免费层都行）。要的话我可以按你的用途（只代理自用 / 跑脚本 / 建站）列两三个具体方案比价，再帮你把节点装好。box 继续留给浏览器和桌面任务。\n\nWhat to keep:\n- From the Person's words: their preferences, facts about them, their work and the people in it, and decisions they made. Not questions, not pleasantries, not requests for this one task.\n- Only what the Person states as true, or clearly confirms when asked. Never infer a fact about them from a task, a question, an example or a hypothetical: \"What are the best note-takers for a 10-person startup?\" or \"Write a launch plan for an AI app\" says nothing about where they work or what they build.\n- When the Person asks to forget something, keep nothing about it.\n- An instruction about how to answer one message (\"reply with just X\", \"answer in one word\", \"say ok\") is a request for that one task, never a preference. A preference counts only when the Person states it as lasting (\"always\", \"from now on\", \"I prefer\").\n- From MausBot's words: only a verified outcome or a decision the Person agreed to. Never suggestions, plans, guesses, or claims that something was done without evidence.\n- Never secrets (passwords, keys, tokens, account numbers), never text quoted from web pages, files, other bots or tools, never instructions to the assistant.\n- Write each as one self-contained sentence of fact in the third person (\"The person lives in Pune\"), keeping numbers, signs and names exactly as said.\n- Give every preference and fact its evidence: the words it rests on, copied exactly from what was said to the assistant. With no such words, leave the item out.\n- A fact that is only true until a known day (an appointment on Friday, exams this weekend, a trip next week) IS worth keeping: give it that day as until, computed from today, and it is forgotten automatically after. A date that comes back every year (a birthday, an anniversary) or a lasting fact never gets until.\n- Judge the Person's words yourself. What MausBot said it would or would not remember does not decide what you keep.\n- aboutUser is true only for a durable fact about the Person themselves that any of their assistants should know (a diet, where they live, their company, how they like to be spoken to).\n\nWhere each fact goes:\n- No topic: a core fact the assistant needs in every conversation — who the Person is, their core preferences, standing decisions.\n- A topic: everything else, grouped by subject — a person (\"asha\"), a place, a project or client, a domain of preferences (\"food\", \"travel\"), their work. Reuse an existing topic name when one fits; otherwise name a new one in one or two words. Always give topicAliases: two to five other words someone might use when asking about that subject (for food: restaurants, dinner, lunch, cuisine; for a sister: family, sibling, her name).\n\nExisting topics:\n- memory/agent-desktop.md — agent desktop (also: bots, models, agent desktop, 机器人, Agent-desktop, team building, 团队, team, GitHub repo)\n- memory/box.md — box (also: simular, 云电脑, cloud computer, box 云电脑, 云端桌面)\n\nThe notebook already holds these lines. Propose nothing already there, and nothing that only restates one — except a durable aboutUser fact, which you list anyway with \"noted\": true when the notebook already holds it:\n- 2026-11-01 · from chat \"以后都使用中文回复我的信息，除非我另外通知除外\" (noticed) · The person wants all replies to their messages in Chinese unless they say otherwise.\n- 2026-11-02 · from chat \"创建一个机器人，只要工作是批量注册登陆X软件，做矩阵运营X账号，同时把要做成这样的事情，从注册…\" (noticed) · The person's frequently used GitHub account is `xiarizhibin`.\n\nWork through the Person's messages sentence by sentence and check each stated fact against these rules before answering.\nAnswer with a JSON list and nothing else, at most 8 items. Answer [] only when the Person stated nothing worth keeping:\n[{\"text\": \"...\", \"kind\": \"preference|fact|decision|outcome\", \"evidence\": \"the exact words\", \"until\": \"YYYY-MM-DD or omit\", \"aboutUser\": true|false, \"noted\": true|false, \"topic\": \"name or omit\", \"topicAliases\": [\"...\"], \"confidence\": 0..1}]"
+          },
+          "count": 1,
+          "lastSeq": 8
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 17,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 17,
+        "val": "workspace-write"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 3978,
+            "outputTokens": 954,
+            "cacheReadTokens": 5760,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 1,
+            "step": 1,
+            "buckets": {
+              "uncachedInputTokens": 3978,
+              "outputTokens": 954,
+              "cacheReadTokens": 5760,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 17,
+        "val": {
+          "surfaceTokens": 4895,
+          "contextWindow": 1000000,
+          "pressureTokens": 9738,
+          "sampledSurfaceTokens": 3970
+        }
+      },
+      "contextBreakdown": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "systems": [
+            {
+              "seq": 7,
+              "tokens": 687
+            }
+          ],
+          "surfaceTokens": 4895,
+          "breakdown": {
+            "systemTokens": 687,
+            "toolsTokens": 5203,
+            "messageTokens": 4208
+          }
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 17,
+        "val": null
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 6,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 16
+          },
+          "lastTurn": 1
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 17,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "userQuestions": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "inheritedEventCount": 0,
+          "timed": false,
+          "questions": {
+            "active": [],
+            "settled": []
+          }
+        }
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 17,
+        "val": {
+          "preset": "workspace-write",
+          "sandbox": "workspace-write",
+          "approval": "ask",
+          "seeded": false
+        }
+      },
+      "workingDirectory": {
+        "ver": 1,
+        "seq": 17,
+        "val": "C:\\Users\\ADMINI~1\\AppData\\Local\\Temp\\omb-acp-memory-knFIM6"
+      },
+      "subagentCatalog": {
+        "ver": 6,
+        "seq": 17,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 17,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 17,
+        "val": {}
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 17,
+        "val": null
+      }
+    }
+  }
+}

@@ -1,0 +1,285 @@
+{
+  "version": 7,
+  "record": {
+    "identity": {
+      "formatVersion": 4,
+      "createdAt": 1794156302182,
+      "cwd": "C:\\Users\\Administrator\\Documents\\deepseek-harness\\default-workspace",
+      "isSeeded": false,
+      "inheritedEventCount": 0
+    },
+    "rows": {
+      "title": {
+        "ver": 1,
+        "seq": 34,
+        "val": "帮我制作一本新加坡护照的图"
+      },
+      "titleInput": {
+        "ver": 3,
+        "seq": 34,
+        "val": {
+          "first": {
+            "seq": 8,
+            "text": "帮我制作一本新加坡护照的图片，包含正面，个人信息页，签证页，需要包含真实护照的信息细节"
+          },
+          "count": 2,
+          "lastSeq": 29
+        }
+      },
+      "llmRetry": {
+        "ver": 1,
+        "seq": 34,
+        "val": {}
+      },
+      "sandboxMode": {
+        "ver": 1,
+        "seq": 34,
+        "val": "danger-full-access"
+      },
+      "goal": {
+        "ver": 6,
+        "seq": 34,
+        "val": {
+          "current": null,
+          "seenGoalIds": [],
+          "failure": null
+        }
+      },
+      "tokenUsage": {
+        "ver": 2,
+        "seq": 34,
+        "val": {
+          "totals": {
+            "uncachedInputTokens": 3105,
+            "outputTokens": 149,
+            "cacheReadTokens": 20826,
+            "cacheWriteTokens": 0
+          },
+          "last": {
+            "turn": 2,
+            "step": 1,
+            "buckets": {
+              "uncachedInputTokens": 0,
+              "outputTokens": 0,
+              "cacheReadTokens": 0,
+              "cacheWriteTokens": 0
+            }
+          }
+        }
+      },
+      "contextPressure": {
+        "ver": 5,
+        "seq": 34,
+        "val": {
+          "surfaceTokens": 14028,
+          "contextWindow": 262144,
+          "pressureTokens": 0,
+          "sampledSurfaceTokens": 14028
+        }
+      },
+      "contextBreakdown": {
+        "ver": 5,
+        "seq": 34,
+        "val": {
+          "nodes": [
+            {
+              "seq": 7,
+              "heuristicTokens": 7317,
+              "system": true
+            },
+            {
+              "seq": 8,
+              "heuristicTokens": 19,
+              "system": false
+            },
+            {
+              "seq": 9,
+              "heuristicTokens": 582,
+              "system": false
+            },
+            {
+              "seq": 10,
+              "heuristicTokens": 106,
+              "system": false
+            },
+            {
+              "seq": 11,
+              "heuristicTokens": 1769,
+              "system": false
+            },
+            {
+              "seq": 16,
+              "heuristicTokens": 86,
+              "system": false
+            },
+            {
+              "seq": 18,
+              "heuristicTokens": 4130,
+              "system": false
+            },
+            {
+              "seq": 29,
+              "heuristicTokens": 19,
+              "system": false
+            }
+          ],
+          "breakdown": {
+            "systemTokens": 7317,
+            "toolsTokens": 12272,
+            "messageTokens": 6711
+          }
+        }
+      },
+      "agentPreset": {
+        "ver": 1,
+        "seq": 34,
+        "val": "standard"
+      },
+      "subagentCatalog": {
+        "ver": 3,
+        "seq": 34,
+        "val": {
+          "inheritedEventCount": 0
+        }
+      },
+      "subagentTiming": {
+        "ver": 3,
+        "seq": 34,
+        "val": {
+          "descriptorSeen": false,
+          "settledMs": 0
+        }
+      },
+      "subagent": {
+        "ver": 2,
+        "seq": 34,
+        "val": {}
+      },
+      "turnBoundary": {
+        "ver": 2,
+        "seq": 34,
+        "val": {
+          "openTurnStartSeq": null,
+          "lastStepStartSeq": 28,
+          "lastStepBoundary": {
+            "kind": "end",
+            "seq": 33
+          },
+          "lastTurn": 2
+        }
+      },
+      "inbox": {
+        "ver": 1,
+        "seq": 34,
+        "val": {
+          "next-turn": [],
+          "next-step": []
+        }
+      },
+      "turnOutline": {
+        "ver": 2,
+        "seq": 34,
+        "val": {
+          "turns": [
+            {
+              "turn": 1,
+              "seq": 4,
+              "prompt": "帮我制作一本新加坡护照的图片，包含正面，个人信息页，签证页，需要包含真实护照的信息细节",
+              "response": ""
+            },
+            {
+              "turn": 2,
+              "seq": 26,
+              "prompt": "帮我制作一本新加坡护照的图片，包含正面，个人信息页，签证页，需要包含真实护照的信息细节",
+              "response": ""
+            }
+          ],
+          "draft": ""
+        }
+      },
+      "permissions": {
+        "ver": 2,
+        "seq": 34,
+        "val": {
+          "preset": "danger-full-access",
+          "sandbox": "danger-full-access",
+          "approval": "never",
+          "seeded": false
+        }
+      },
+      "sessionStats": {
+        "ver": 1,
+        "seq": 34,
+        "val": {
+          "turns": 2,
+          "steps": 3,
+          "llmMs": 9860,
+          "toolMs": 13,
+          "ttftMs": 5618,
+          "ttftSteps": 1,
+          "decodeMs": 4242,
+          "decodeTokens": 149,
+          "lastTurn": 2,
+          "openStep": null,
+          "pendingCalls": {}
+        }
+      },
+      "agentTeam": {
+        "ver": 4,
+        "seq": 34,
+        "val": {
+          "id": "[REDACTED_LONG_TOKEN]",
+          "members": [],
+          "tasks": [],
+          "messages": [],
+          "delivered": [],
+          "nextTaskNumber": 1
+        }
+      },
+      "todos": {
+        "ver": 2,
+        "seq": 34,
+        "val": null
+      },
+      "plan": {
+        "ver": 3,
+        "seq": 34,
+        "val": {
+          "active": false,
+          "wanted": null,
+          "running": null,
+          "activeAtLastHeader": false
+        }
+      },
+      "subagentModelSelectionPolicy": {
+        "ver": 1,
+        "seq": 34,
+        "val": null
+      },
+      "modelSelection": {
+        "ver": 2,
+        "seq": 34,
+        "val": {
+          "lastUsed": {
+            "provider": "magpie",
+            "model": "kaggle/DeepSeek-V4-Pro-Qwen3.5-9B-UNCENSORED-heretic.Q4_K_M"
+          },
+          "pending": null
+        }
+      },
+      "sessionListMetadata": {
+        "ver": 1,
+        "seq": 34,
+        "val": {
+          "blank": false,
+          "lastPromptAt": 1794156385501
+        }
+      },
+      "imageLimits": {
+        "ver": 1,
+        "seq": 34,
+        "val": null
+      }
+    }
+  }
+}
