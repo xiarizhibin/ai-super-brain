@@ -8,7 +8,7 @@
 & "$env:AI_BRAIN_HOME\tools\brain-sync.ps1"
 ```
 
-读取：`README.md`、`AGENT_PROTOCOL.md`、`KNOWLEDGE_SCHEMA.md`，再按任务读取 `01_KNOWLEDGE/`、`03_RULES/`、`04_MEMORY/`、`05_SESSIONS/`。
+读取：`README.md`、`AGENT_PROTOCOL.md`、`KNOWLEDGE_SCHEMA.md`，再按任务读取 `01_KNOWLEDGE/`、`03_RULES/`、`04_MEMORY/`、`05_SESSIONS/`；需要追溯历史项目时搜索 `00_INBOX/imported/`，其中内容必须先核验，不得直接当作事实或规则。
 
 会话结束时，Agent 先把结构化总结保存为临时 Markdown 文件，然后执行：
 
