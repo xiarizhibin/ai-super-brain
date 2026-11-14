@@ -1,0 +1,30 @@
+C drive cleanup round 2 2026-08-26 07:31:26
+Planned MB: 1719
+Deleted items: 21
+Deleted MB: 1719
+Failed items: 20
+Failed MB: 0
+
+Manifest: C:\Users\Administrator\Documents\Codex\2026-08-26\new-chat\outputs\c_cleanup_round2_manifest.csv
+
+Failed details:
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.

@@ -1,0 +1,67 @@
+{
+  "settings": {
+    "mock": false,
+    "browser": {
+      "channel": "msedge",
+      "headless": true
+    },
+    "scan": {
+      "intervalMinutes": 5,
+      "commentLimit": 30,
+      "onlyNew": true
+    },
+    "reply": {
+      "mode": "ai",
+      "autoPost": false,
+      "maxPerRun": 3,
+      "maxPerHour": 12,
+      "minDelaySeconds": 45,
+      "maxLength": 300,
+      "templates": [
+        "谢谢你的评论，{username}！欢迎常来玩～",
+        "感谢支持，你的反馈我记下啦！",
+        "哈哈，这个角度有意思，多谢留言～",
+        "谢谢观看！有想看的内容欢迎告诉我。"
+      ],
+      "ai": {
+        "baseUrl": "https://api.deepseek.com",
+        "model": "deepseek-v4-flash",
+        "apiKey": "[REDACTED_TOKEN]",
+        "systemPrompt": "你是一位自然、友善的创作者，正在回复粉丝在 TikTok 视频下的评论。回复要简短、真诚、贴合评论内容，不超过 80 字，不要用太多表情符号。"
+      },
+      "filters": {
+        "includeKeywords": [],
+        "excludeKeywords": [
+          "广告",
+          "加我",
+          "刷粉",
+          "私我"
+        ]
+      }
+    },
+    "selectors": {
+      "commentItem": "[data-e2e=\"comment-item\"]",
+      "commentText": "[data-e2e=\"comment-text\"]",
+      "replyButton": "[data-e2e=\"comment-reply\"], button[aria-label*=\"Reply\"], button:has-text(\"回复\")",
+      "replyInput": "[data-e2e=\"comment-input\"], textarea[data-e2e=\"comment-input\"], textarea",
+      "postButton": "[data-e2e=\"comment-post\"], button:has-text(\"发布\"), button:has-text(\"Post\")"
+    },
+    "ownUsername": ""
+  },
+  "videos": [
+    {
+      "id": "0e4ytt8011",
+      "url": "https://www.tiktok.com/@tobinxiong/video/7565602682023464213",
+      "enabled": false,
+      "addedAt": 1787433228209
+    }
+  ],
+  "comments": [],
+  "replyHistory": [],
+  "session": {
+    "loggedIn": true,
+    "username": "",
+    "lastCheckAt": 1787433140123
+  },
+  "lastScanAt": 1787432174283
+}

@@ -1,0 +1,9 @@
+
+TotalImages     : 13168
+SizeDuplicates  : 3853
+DuplicateGroups : 979
+DuplicateFiles  : 1242
+WastedMB        : 634.26
+ElapsedSeconds  : 18.1
+
+

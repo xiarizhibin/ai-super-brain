@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "agent-router": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://[REDACTED_LONG_TOKEN].europe-west1.run.app/mcp/sse"
+      ]
+    }
+  }
+}

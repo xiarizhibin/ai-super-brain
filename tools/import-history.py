@@ -128,6 +128,28 @@ def import_workbuddy(manifest):
             total += copy_text_file(src, dest); count += 1
     manifest.append({"source": "workbuddy", "path": str(root), "files": count, "bytes": total})
 
+def import_chatgpt_artifacts(manifest):
+    # E:\\codex is a dated project-artifact archive, not a standard conversations.json export.
+    root = Path(r"E:\\codex")
+    allowed = {".md", ".mdx", ".txt", ".json", ".jsonl", ".yaml", ".yml"}
+    excluded_parts = {"node_modules", "dist", "build", "vendor", "gopath", "site-packages", "__pycache__"}
+    excluded_names = {"key.txt", "package-lock.json", "sha256sums.txt"}
+    count = 0; total = 0
+    if root.exists():
+        for src in root.rglob("*"):
+            if not src.is_file() or src.suffix.lower() not in allowed:
+                continue
+            if any(part.lower() in excluded_parts for part in src.parts):
+                continue
+            if src.name.lower() in excluded_names or "bookmark" in src.name.lower() or src.name.lower() == "history.json":
+                continue
+            if "\\outputs\\" not in str(src).lower():
+                continue
+            rel = src.relative_to(root)
+            dest = OUT / "chatgpt-project-artifacts" / safe_name(str(rel).replace("\\", "__"))
+            total += copy_text_file(src, dest); count += 1
+    manifest.append({"source": "chatgpt-project-artifacts", "path": str(root), "files": count, "bytes": total})
+
 def main():
     OUT.mkdir(parents=True, exist_ok=True)
     manifest = [{"imported_at": datetime.now().isoformat(timespec="seconds"), "policy": "text-only, redacted, inbox-only"}]
@@ -137,6 +159,7 @@ def main():
     import_openmausbot(manifest)
     import_openclaw(manifest)
     import_workbuddy(manifest)
+    import_chatgpt_artifacts(manifest)
     write_text(OUT / "IMPORT_MANIFEST.json", json.dumps(manifest, ensure_ascii=False, indent=2))
     print(json.dumps(manifest, ensure_ascii=False, indent=2))
 

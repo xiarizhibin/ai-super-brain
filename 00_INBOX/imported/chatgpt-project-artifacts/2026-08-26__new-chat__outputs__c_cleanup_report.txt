@@ -1,0 +1,104 @@
+C drive cleanup report 2026-08-26 07:12:15
+Planned MB: 3987.1
+Deleted files/items: 292
+Deleted MB: 2858.7
+Failed items: 91
+Failed MB: 1128.4
+Hibernate disabled: False
+
+Manifest: C:\Users\Administrator\Documents\Codex\2026-08-26\new-chat\outputs\c_cleanup_manifest.csv
+
+Log:
+
+Failed details:
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp | 0 | The process cannot access the file 'C:\Users\Administrator\AppData\Local\Temp\[REDACTED_LONG_TOKEN].tmp' because it is being used by another process.
+C:\Windows\Panther\FastCleanup | 0 | Access to the path 'C:\Windows\Panther\FastCleanup' is denied.
+C:\Windows\Panther\img | 8300 | Access to the path 'C:\Windows\Panther\img\classicon_{[REDACTED_LONG_TOKEN]}.bmp' is denied.
+C:\Windows\Panther\InboxAlternateData | 3193899 | Access to the path 'C:\Windows\Panther\InboxAlternateData\appraiser.sdb' is denied.
+C:\Windows\Panther\Journals | 10531347 | Access to the path 'C:\Windows\Panther\Journals\Framework\MigJournal.xml' is denied.
+C:\Windows\Panther\MigrationShims | 12023656 | Access to the path 'C:\Windows\Panther\MigrationShims\MigShim1\State' is denied.
+C:\Windows\Panther\monitor | 482536584 | Access to the path 'C:\Windows\Panther\monitor\WinSetupMon.log' is denied.
+C:\Windows\Panther\Resources | 0 | Access to the path 'C:\Windows\Panther\Resources' is denied.
+C:\Windows\Panther\Rollback | 63560928 | Access to the path 'C:\Windows\Panther\Rollback\EFI\Microsoft\Boot\bg-BG\bootmgfw.efi.mui' is denied.
+C:\Windows\Panther\setup.exe | 0 | Access to the path 'C:\Windows\Panther\setup.exe' is denied.
+C:\Windows\Panther\UnattendGC | 315405 | Access to the path 'C:\Windows\Panther\UnattendGC\diagerr.xml' is denied.
+C:\Windows\Panther\_s_AFAF.tmp | 344789 | Access to the path 'C:\Windows\Panther\_s_AFAF.tmp' is denied.
+C:\Windows\Panther\Alt_Appraiser_Data.ini | 138581 | Access to the path 'C:\Windows\Panther\Alt_Appraiser_Data.ini' is denied.
+C:\Windows\Panther\AltData.cab | 2833962 | Access to the path 'C:\Windows\Panther\AltData.cab' is denied.
+C:\Windows\Panther\Appraiser_Data.ini | 140250 | Access to the path 'C:\Windows\Panther\Appraiser_Data.ini' is denied.
+C:\Windows\Panther\Appraiser_InboxAlternateData.cab | 2871958 | Access to the path 'C:\Windows\Panther\Appraiser_InboxAlternateData.cab' is denied.
+C:\Windows\Panther\Appraiser_TelemetryRunList.xml | 100823 | Access to the path 'C:\Windows\Panther\Appraiser_TelemetryRunList.xml' is denied.
+C:\Windows\Panther\appraiser.sdb | 2818664 | Access to the path 'C:\Windows\Panther\appraiser.sdb' is denied.
+C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml | 2257 | Access to the path 'C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml' is denied.
+C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml | 2339 | Access to the path 'C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml' is denied.
+C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml | 206 | Access to the path 'C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml' is denied.
+C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml | 206 | Access to the path 'C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml' is denied.
+C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml | 206 | Access to the path 'C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml' is denied.
+C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml | 864 | Access to the path 'C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml' is denied.
+C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml | 990 | Access to the path 'C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml' is denied.
+C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml | 3316 | Access to the path 'C:\Windows\Panther\[REDACTED_LONG_TOKEN].xml' is denied.
+C:\Windows\Panther\compatscancache.dat | 8448 | Access to the path 'C:\Windows\Panther\compatscancache.dat' is denied.
+C:\Windows\Panther\Contents0.dir | 68 | Access to the path 'C:\Windows\Panther\Contents0.dir' is denied.
+C:\Windows\Panther\diagerr.xml | 33744 | Access to the path 'C:\Windows\Panther\diagerr.xml' is denied.
+C:\Windows\Panther\diagwrn.xml | 1793177 | Access to the path 'C:\Windows\Panther\diagwrn.xml' is denied.
+C:\Windows\Panther\DlTel.Merge.00001.etl | 17867 | Access to the path 'C:\Windows\Panther\DlTel.Merge.00001.etl' is denied.
+C:\Windows\Panther\FirstBootTel.etl.002 | 327680 | Access to the path 'C:\Windows\Panther\FirstBootTel.etl.002' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.1.15.4.2.4.0.0_APPRAISER_EverythingSys.bin | 8126 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.1.15.4.2.4.0.0_APPRAISER_EverythingSys.bin' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.1.15.4.2.4.0.0_APPRAISER_HumanReadable.xml | 25072 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.1.15.4.2.4.0.0_APPRAISER_HumanReadable.xml' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.1.15.4.2.4.0.0_APPRAISER_SetupOutput.xml | 348 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.1.15.4.2.4.0.0_APPRAISER_SetupOutput.xml' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.1.15.4.2.4.0.0_APPRAISER_SetupOutputHw.xml | 26 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.1.15.4.2.4.0.0_APPRAISER_SetupOutputHw.xml' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.[REDACTED_LONG_TOKEN].bin | 224267 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.[REDACTED_LONG_TOKEN].bin' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.[REDACTED_LONG_TOKEN].bin | 4118429 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.[REDACTED_LONG_TOKEN].bin' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.[REDACTED_LONG_TOKEN].bin | 40450 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.[REDACTED_LONG_TOKEN].bin' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.[REDACTED_LONG_TOKEN].bin | 1616498 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.[REDACTED_LONG_TOKEN].bin' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.0_APPRAISER_HumanReadable.xml | 12445542 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.0_APPRAISER_HumanReadable.xml' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.0_APPRAISER_Migration.xml | 5796 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.0_APPRAISER_Migration.xml' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.0_APPRAISER_SetupOutput.xml | 5062 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.0_APPRAISER_SetupOutput.xml' is denied.
+C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.0_APPRAISER_SetupOutputDrv.xml | 4338 | Access to the path 'C:\Windows\Panther\iOiHgj-2EESHCNBw.3.2.2.3.8.5.0.0_APPRAISER_SetupOutputDrv.xml' is denied.
+C:\Windows\Panther\LatentAcquisitionActionList.xml | 203026 | Access to the path 'C:\Windows\Panther\LatentAcquisitionActionList.xml' is denied.
+C:\Windows\Panther\MainQueueOnline0.que | 24938 | Access to the path 'C:\Windows\Panther\MainQueueOnline0.que' is denied.
+C:\Windows\Panther\MigLog.xml | 139040548 | Access to the path 'C:\Windows\Panther\MigLog.xml' is denied.
+C:\Windows\Panther\ScanResult.xml | 3316 | Access to the path 'C:\Windows\Panther\ScanResult.xml' is denied.
+C:\Windows\Panther\setup.etl | 1191936 | Access to the path 'C:\Windows\Panther\setup.etl' is denied.
+C:\Windows\Panther\setupact.log | 427185992 | Access to the path 'C:\Windows\Panther\setupact.log' is denied.
+C:\Windows\Panther\setuperr.log | 7893 | Access to the path 'C:\Windows\Panther\setuperr.log' is denied.
+C:\Windows\Panther\setupinfo | 16640 | Access to the path 'C:\Windows\Panther\setupinfo' is denied.
+C:\Windows\Panther\WinRETel.etl.001 | 5507 | Access to the path 'C:\Windows\Panther\WinRETel.etl.001' is denied.
+C:\Windows\Panther\WinSetupMon.log | 13411184 | Access to the path 'C:\Windows\Panther\WinSetupMon.log' is denied.

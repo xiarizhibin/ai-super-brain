@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "project": "example-app",
+  "current_stage": "project_init",
+  "status": "in_progress",
+  "version": "0.1.0",
+  "created_at": "2026-01-01T00:00:00+00:00",
+  "updated_at": "2026-01-01T00:00:00+00:00",
+  "gates": {
+    "project_init": { "passed": false, "evidence": [] },
+    "requirements": { "passed": false, "evidence": [] },
+    "prd": { "passed": false, "evidence": [] },
+    "breakdown": { "passed": false, "evidence": [] },
+    "architecture": { "passed": false, "evidence": [] },
+    "ui_ux": { "passed": false, "evidence": [] },
+    "env_setup": { "passed": false, "evidence": [] },
+    "implementation": { "passed": false, "evidence": [] },
+    "code_review": { "passed": false, "evidence": [] },
+    "build": { "passed": false, "evidence": [] },
+    "test": { "passed": false, "evidence": [] },
+    "fix": { "passed": false, "evidence": [] },
+    "regression": { "passed": false, "evidence": [] },
+    "download_verify": { "passed": false, "evidence": [] },
+    "install": { "passed": false, "evidence": [] },
+    "runtime_verify": { "passed": false, "evidence": [] },
+    "perf_optimize": { "passed": false, "evidence": [] },
+    "release": { "passed": false, "evidence": [] },
+    "monitor": { "passed": false, "evidence": [] },
+    "update_rollback": { "passed": false, "evidence": [] }
+  },
+  "approvals": [
+    {
+      "id": "approval-001",
+      "stage": "requirements",
+      "question": "确认需求清单与优先级？",
+      "status": "pending",
+      "options": []
+    }
+  ],
+  "retry": {
+    "stage": null,
+    "attempts": 0,
+    "max_attempts": 3
+  },
+  "artifacts": {}
+}
