@@ -25,8 +25,10 @@ Copy-Item -LiteralPath $SummaryFile -Destination $target -Force
 
 & (Join-Path $BrainHome 'tools\brain-sync.ps1') -BrainHome $BrainHome
 $mutex = New-Object System.Threading.Mutex($false, 'Global\AI_SUPER_BRAIN_GIT')
+$acquired = $false
 try {
-    if (-not $mutex.WaitOne(30000)) { throw 'Another brain Git operation is running.' }
+    $acquired = $mutex.WaitOne(30000)
+    if (-not $acquired) { throw 'Another brain Git operation is running.' }
     git -C $BrainHome add -- $target
     git -C $BrainHome diff --cached --quiet
     if ($LASTEXITCODE -eq 0) { Write-Host 'No changes to commit.'; exit 0 }
@@ -36,6 +38,7 @@ try {
     if ($LASTEXITCODE -ne 0) { throw 'git push failed.' }
 }
 finally {
-    if ($mutex) { $mutex.ReleaseMutex() | Out-Null; $mutex.Dispose() }
+    if ($acquired) { $mutex.ReleaseMutex() | Out-Null }
+    if ($mutex) { $mutex.Dispose() }
 }
 Write-Host "Uploaded: $target"
