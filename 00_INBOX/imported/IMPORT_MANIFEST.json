@@ -1,6 +1,6 @@
 [
   {
-    "imported_at": "2026-11-15T00:29:13",
+    "imported_at": "2026-11-15T00:34:14",
     "policy": "text-only, redacted, inbox-only"
   },
   {
@@ -18,7 +18,7 @@
     "source": "deepseek-harness",
     "path": "C:\\Users\\Administrator\\.dsh\\storages\\session_projcache\\sessions",
     "files": 168,
-    "bytes": 4420863
+    "bytes": 4407493
   },
   {
     "source": "kun",
@@ -43,6 +43,12 @@
     "path": "C:\\Users\\Administrator\\.workbuddy",
     "files": 11,
     "bytes": 4785
+  },
+  {
+    "source": "codex",
+    "path": "C:\\Users\\Administrator\\.codex",
+    "files": 27,
+    "bytes": 15457374
   },
   {
     "source": "chatgpt-project-artifacts",

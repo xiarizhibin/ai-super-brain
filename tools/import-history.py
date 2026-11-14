@@ -128,6 +128,21 @@ def import_workbuddy(manifest):
             total += copy_text_file(src, dest); count += 1
     manifest.append({"source": "workbuddy", "path": str(root), "files": count, "bytes": total})
 
+def import_codex(manifest):
+    root = USER / ".codex"
+    count = 0; total = 0
+    sessions = root / "sessions"
+    if sessions.exists():
+        for src in sessions.rglob("*.jsonl"):
+            rel = src.relative_to(root)
+            dest = OUT / "codex" / safe_name(str(rel).replace("\\", "__"))
+            total += copy_text_file(src, dest); count += 1
+    for src in (root / "history.jsonl", root / "session_index.jsonl", root / "transcription-history.jsonl"):
+        if src.exists():
+            dest = OUT / "codex" / safe_name(src.name)
+            total += copy_text_file(src, dest); count += 1
+    manifest.append({"source": "codex", "path": str(root), "files": count, "bytes": total})
+
 def import_chatgpt_artifacts(manifest):
     # E:\\codex is a dated project-artifact archive, not a standard conversations.json export.
     root = Path(r"E:\\codex")
@@ -159,6 +174,7 @@ def main():
     import_openmausbot(manifest)
     import_openclaw(manifest)
     import_workbuddy(manifest)
+    import_codex(manifest)
     import_chatgpt_artifacts(manifest)
     write_text(OUT / "IMPORT_MANIFEST.json", json.dumps(manifest, ensure_ascii=False, indent=2))
     print(json.dumps(manifest, ensure_ascii=False, indent=2))

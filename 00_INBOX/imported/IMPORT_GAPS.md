@@ -12,6 +12,7 @@
 - OpenClaw：`C:\Users\Administrator\.openclaw\agents\main\agent\openclaw-agent.sqlite` 的 transcript_events 表
 - Workbuddy：`C:\Users\Administrator\.workbuddy\memory`、`sessions`、`plans` 中的文本文件
 - ChatGPT 项目成果：`E:\codex` 下 `outputs` 目录中的 33 个文档、报告和配置说明
+- Codex：`C:\Users\Administrator\.codex\sessions` 下 24 个 rollout JSONL 会话，另含历史索引文件
 
 ## 未发现可导入的本地会话正文
 
