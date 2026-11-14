@@ -11,12 +11,12 @@
     "rows": {
       "title": {
         "ver": 1,
-        "seq": 1182,
+        "seq": 1269,
         "val": "多Agent云端知识库方案评估"
       },
       "titleInput": {
         "ver": 3,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "first": {
             "seq": 8,
@@ -28,17 +28,17 @@
       },
       "llmRetry": {
         "ver": 1,
-        "seq": 1182,
+        "seq": 1269,
         "val": {}
       },
       "sandboxMode": {
         "ver": 1,
-        "seq": 1182,
+        "seq": 1269,
         "val": "danger-full-access"
       },
       "goal": {
         "ver": 6,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "current": {
             "goal": {
@@ -61,21 +61,21 @@
       },
       "tokenUsage": {
         "ver": 2,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "totals": {
-            "uncachedInputTokens": 451867,
-            "outputTokens": 37775,
-            "cacheReadTokens": 13893248,
+            "uncachedInputTokens": 484043,
+            "outputTokens": 41886,
+            "cacheReadTokens": 15672064,
             "cacheWriteTokens": 0
           },
           "last": {
             "turn": 16,
-            "step": 19,
+            "step": 34,
             "buckets": {
-              "uncachedInputTokens": 1689,
-              "outputTokens": 232,
-              "cacheReadTokens": 101760,
+              "uncachedInputTokens": 262,
+              "outputTokens": 409,
+              "cacheReadTokens": 133248,
               "cacheWriteTokens": 0
             }
           }
@@ -83,17 +83,17 @@
       },
       "contextPressure": {
         "ver": 5,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
-          "surfaceTokens": 68599,
+          "surfaceTokens": 90173,
           "contextWindow": 272000,
-          "pressureTokens": 103449,
-          "sampledSurfaceTokens": 68414
+          "pressureTokens": 133510,
+          "sampledSurfaceTokens": 89819
         }
       },
       "contextBreakdown": {
         "ver": 5,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "nodes": [
             {
@@ -825,30 +825,210 @@
               "seq": 1180,
               "heuristicTokens": 34,
               "system": false
+            },
+            {
+              "seq": 1183,
+              "heuristicTokens": 124,
+              "system": false
+            },
+            {
+              "seq": 1185,
+              "heuristicTokens": 256,
+              "system": false
+            },
+            {
+              "seq": 1188,
+              "heuristicTokens": 225,
+              "system": false
+            },
+            {
+              "seq": 1190,
+              "heuristicTokens": 112,
+              "system": false
+            },
+            {
+              "seq": 1192,
+              "heuristicTokens": 109,
+              "system": false
+            },
+            {
+              "seq": 1194,
+              "heuristicTokens": 85,
+              "system": false
+            },
+            {
+              "seq": 1196,
+              "heuristicTokens": 15,
+              "system": false
+            },
+            {
+              "seq": 1199,
+              "heuristicTokens": 240,
+              "system": false
+            },
+            {
+              "seq": 1201,
+              "heuristicTokens": 265,
+              "system": false
+            },
+            {
+              "seq": 1204,
+              "heuristicTokens": 177,
+              "system": false
+            },
+            {
+              "seq": 1206,
+              "heuristicTokens": 670,
+              "system": false
+            },
+            {
+              "seq": 1209,
+              "heuristicTokens": 147,
+              "system": false
+            },
+            {
+              "seq": 1211,
+              "heuristicTokens": 143,
+              "system": false
+            },
+            {
+              "seq": 1214,
+              "heuristicTokens": 102,
+              "system": false
+            },
+            {
+              "seq": 1216,
+              "heuristicTokens": 12491,
+              "system": false
+            },
+            {
+              "seq": 1219,
+              "heuristicTokens": 257,
+              "system": false
+            },
+            {
+              "seq": 1221,
+              "heuristicTokens": 536,
+              "system": false
+            },
+            {
+              "seq": 1223,
+              "heuristicTokens": 448,
+              "system": false
+            },
+            {
+              "seq": 1226,
+              "heuristicTokens": 506,
+              "system": false
+            },
+            {
+              "seq": 1228,
+              "heuristicTokens": 452,
+              "system": false
+            },
+            {
+              "seq": 1230,
+              "heuristicTokens": 88,
+              "system": false
+            },
+            {
+              "seq": 1232,
+              "heuristicTokens": 1431,
+              "system": false
+            },
+            {
+              "seq": 1235,
+              "heuristicTokens": 102,
+              "system": false
+            },
+            {
+              "seq": 1237,
+              "heuristicTokens": 450,
+              "system": false
+            },
+            {
+              "seq": 1240,
+              "heuristicTokens": 115,
+              "system": false
+            },
+            {
+              "seq": 1242,
+              "heuristicTokens": 564,
+              "system": false
+            },
+            {
+              "seq": 1245,
+              "heuristicTokens": 28,
+              "system": false
+            },
+            {
+              "seq": 1247,
+              "heuristicTokens": 17,
+              "system": false
+            },
+            {
+              "seq": 1250,
+              "heuristicTokens": 29,
+              "system": false
+            },
+            {
+              "seq": 1252,
+              "heuristicTokens": 18,
+              "system": false
+            },
+            {
+              "seq": 1255,
+              "heuristicTokens": 110,
+              "system": false
+            },
+            {
+              "seq": 1257,
+              "heuristicTokens": 742,
+              "system": false
+            },
+            {
+              "seq": 1260,
+              "heuristicTokens": 90,
+              "system": false
+            },
+            {
+              "seq": 1262,
+              "heuristicTokens": 76,
+              "system": false
+            },
+            {
+              "seq": 1265,
+              "heuristicTokens": 320,
+              "system": false
+            },
+            {
+              "seq": 1267,
+              "heuristicTokens": 34,
+              "system": false
             }
           ],
           "breakdown": {
             "systemTokens": 7358,
             "toolsTokens": 15842,
-            "messageTokens": 61241
+            "messageTokens": 82815
           }
         }
       },
       "agentPreset": {
         "ver": 1,
-        "seq": 1182,
+        "seq": 1269,
         "val": "standard"
       },
       "subagentCatalog": {
         "ver": 3,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "inheritedEventCount": 0
         }
       },
       "subagentTiming": {
         "ver": 3,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "descriptorSeen": false,
           "settledMs": 0,
@@ -857,25 +1037,25 @@
       },
       "subagent": {
         "ver": 2,
-        "seq": 1182,
+        "seq": 1269,
         "val": {}
       },
       "turnBoundary": {
         "ver": 2,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "openTurnStartSeq": 1007,
-          "lastStepStartSeq": 1182,
+          "lastStepStartSeq": 1269,
           "lastStepBoundary": {
             "kind": "start",
-            "seq": 1182
+            "seq": 1269
           },
           "lastTurn": 16
         }
       },
       "inbox": {
         "ver": 1,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "next-turn": [],
           "next-step": []
@@ -883,7 +1063,7 @@
       },
       "turnOutline": {
         "ver": 2,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "turns": [
             {
@@ -988,7 +1168,7 @@
       },
       "permissions": {
         "ver": 2,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "preset": "danger-full-access",
           "sandbox": "danger-full-access",
@@ -998,21 +1178,21 @@
       },
       "sessionStats": {
         "ver": 1,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "turns": 16,
-          "steps": 189,
-          "llmMs": 1667655,
-          "toolMs": 1104188,
-          "ttftMs": 1249633,
-          "ttftSteps": 189,
-          "decodeMs": 418022,
-          "decodeTokens": 37775,
+          "steps": 204,
+          "llmMs": 1809727,
+          "toolMs": 1283661,
+          "ttftMs": 1353854,
+          "ttftSteps": 204,
+          "decodeMs": 455873,
+          "decodeTokens": 41886,
           "lastTurn": 16,
           "openStep": {
             "turn": 16,
-            "step": 20,
-            "startTime": 1794676292377,
+            "step": 35,
+            "startTime": 1794676615200,
             "firstTokenTime": null
           },
           "pendingCalls": {}
@@ -1020,7 +1200,7 @@
       },
       "agentTeam": {
         "ver": 4,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "id": "[REDACTED_LONG_TOKEN]",
           "members": [],
@@ -1032,12 +1212,12 @@
       },
       "todos": {
         "ver": 2,
-        "seq": 1182,
+        "seq": 1269,
         "val": null
       },
       "plan": {
         "ver": 3,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "active": false,
           "wanted": null,
@@ -1047,12 +1227,12 @@
       },
       "subagentModelSelectionPolicy": {
         "ver": 1,
-        "seq": 1182,
+        "seq": 1269,
         "val": null
       },
       "modelSelection": {
         "ver": 2,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "lastUsed": {
             "provider": "magpie-responses",
@@ -1063,7 +1243,7 @@
       },
       "sessionListMetadata": {
         "ver": 1,
-        "seq": 1182,
+        "seq": 1269,
         "val": {
           "blank": false,
           "lastPromptAt": 1794675599060
@@ -1071,7 +1251,7 @@
       },
       "imageLimits": {
         "ver": 1,
-        "seq": 1182,
+        "seq": 1269,
         "val": null
       }
     }

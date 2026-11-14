@@ -1,6 +1,6 @@
 [
   {
-    "imported_at": "2026-11-15T00:11:41",
+    "imported_at": "2026-11-15T00:17:04",
     "policy": "text-only, redacted, inbox-only"
   },
   {
@@ -9,10 +9,16 @@
     "bytes": 4235
   },
   {
+    "source": "claude-code",
+    "path": "C:\\Users\\Administrator\\AppData\\Local\\Claude-3p\\claude-code-sessions",
+    "files": 16,
+    "bytes": 327703
+  },
+  {
     "source": "deepseek-harness",
     "path": "C:\\Users\\Administrator\\.dsh\\storages\\session_projcache\\sessions",
     "files": 168,
-    "bytes": 4410127
+    "bytes": 4414583
   },
   {
     "source": "kun",

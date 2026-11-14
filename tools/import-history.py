@@ -50,6 +50,14 @@ def import_claude(manifest):
     if src.exists():
         n = copy_text_file(src, OUT / "claude" / "history.jsonl")
         manifest.append({"source": "claude", "path": str(src), "bytes": n})
+    sessions = USER / "AppData" / "Local" / "Claude-3p" / "claude-code-sessions"
+    count = 0; total = 0
+    if sessions.exists():
+        for item in sessions.rglob("*.json"):
+            rel = item.relative_to(sessions)
+            dest = OUT / "claude-code" / "sessions" / safe_name(str(rel).replace("\\\\", "__"))
+            total += copy_text_file(item, dest); count += 1
+    manifest.append({"source": "claude-code", "path": str(sessions), "files": count, "bytes": total})
 
 def import_dsh(manifest):
     root = USER / ".dsh" / "storages" / "session_projcache" / "sessions"
